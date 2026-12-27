@@ -6,12 +6,12 @@ import java.util.List;
 import java.util.Map;
 
 import bit.minisys.minicc.parser.ast.*;
-// һ����������ֻʵ���˼ӷ�
+// Example for addition and assignment / 加法与赋值示例
 public class ExampleICBuilder implements ASTVisitor{
 
-	private Map<ASTNode, ASTNode> map;				// ʹ��map�洢�ӽڵ�ķ���ֵ��key��Ӧ�ӽڵ㣬value��Ӧ����ֵ��valueĿǰ������ASTIdentifier,ASTIntegerConstant,TemportaryValue...
-	private List<Quat> quats;						// ���ɵ���Ԫʽ�б�
-	private Integer tmpId;							// ��ʱ�������
+	private Map<ASTNode, ASTNode> map;				// Each child node maps to its result. / 子节点及其结果
+	private List<Quat> quats;						// Generated quadruples / 生成的四元式列表
+	private Integer tmpId;							// Temporary identifier / 临时变量编号
 	public ExampleICBuilder() {
 		map = new HashMap<ASTNode, ASTNode>();
 		quats = new LinkedList<Quat>();
@@ -32,37 +32,37 @@ public class ExampleICBuilder implements ASTVisitor{
 	@Override
 	public void visit(ASTDeclaration declaration) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTArrayDeclarator arrayDeclarator) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTVariableDeclarator variableDeclarator) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTFunctionDeclarator functionDeclarator) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTParamsDeclarator paramsDeclarator) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTArrayAccess arrayAccess) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -71,13 +71,13 @@ public class ExampleICBuilder implements ASTVisitor{
 		ASTNode res = null;
 		ASTNode opnd1 = null;
 		ASTNode opnd2 = null;
-		
+
 		if (op.equals("=")) {
-			// ��ֵ����
-			// ��ȡ����ֵ�Ķ���res
+			// Assignment / 赋值
+			// Find the target of the assignment. / 查找赋值目标。
 			visit(binaryExpression.expr1);
 			res = map.get(binaryExpression.expr1);
-			// �ж�Դ����������, Ϊ�˱������a = b + c; ����������Ԫʽ��tmp1 = b + c; a = tmp1;�������Ҳ�����ñ�ķ������
+			// Use the operands directly for a = b + c. / 直接使用右侧操作数，减少临时变量。
 			if (binaryExpression.expr2 instanceof ASTIdentifier) {
 				opnd1 = binaryExpression.expr2;
 			}else if(binaryExpression.expr2 instanceof ASTIntegerConstant) {
@@ -92,9 +92,9 @@ public class ExampleICBuilder implements ASTVisitor{
 			}else {
 				// else ...
 			}
-			
+
 		}else if (op.equals("+")) {
-			// �ӷ�����������洢���м����
+			// Store the sum in a temporary value. / 用临时变量保存加法结果。
 			res = new TemporaryValue(++tmpId);
 			visit(binaryExpression.expr1);
 			opnd1 = map.get(binaryExpression.expr1);
@@ -103,7 +103,7 @@ public class ExampleICBuilder implements ASTVisitor{
 		}else {
 			// else..
 		}
-		
+
 		// build quat
 		Quat quat = new Quat(op, res, opnd1, opnd2);
 		quats.add(quat);
@@ -113,25 +113,25 @@ public class ExampleICBuilder implements ASTVisitor{
 	@Override
 	public void visit(ASTBreakStatement breakStat) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTContinueStatement continueStatement) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTCastExpression castExpression) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTCharConstant charConst) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -143,13 +143,13 @@ public class ExampleICBuilder implements ASTVisitor{
 				visit((ASTStatement)node);
 			}
 		}
-		
+
 	}
 
 	@Override
 	public void visit(ASTConditionExpression conditionExpression) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -195,19 +195,19 @@ public class ExampleICBuilder implements ASTVisitor{
 	@Override
 	public void visit(ASTFloatConstant floatConst) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTFunctionCall funcCall) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTGotoStatement gotoStat) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -218,7 +218,7 @@ public class ExampleICBuilder implements ASTVisitor{
 	@Override
 	public void visit(ASTInitList initList) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -229,67 +229,67 @@ public class ExampleICBuilder implements ASTVisitor{
 	@Override
 	public void visit(ASTIterationDeclaredStatement iterationDeclaredStat) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTIterationStatement iterationStat) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTLabeledStatement labeledStat) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTMemberAccess memberAccess) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTPostfixExpression postfixExpression) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTReturnStatement returnStat) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTSelectionStatement selectionStat) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTStringConstant stringConst) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTTypename typename) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTUnaryExpression unaryExpression) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
 	public void visit(ASTUnaryTypename unaryTypename) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -300,7 +300,7 @@ public class ExampleICBuilder implements ASTVisitor{
 	@Override
 	public void visit(ASTDeclarator declarator) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	@Override
@@ -331,7 +331,7 @@ public class ExampleICBuilder implements ASTVisitor{
 	@Override
 	public void visit(ASTToken token) throws Exception {
 		// TODO Auto-generated method stub
-		
+
 	}
 
 }

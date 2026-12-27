@@ -1,1 +1,16 @@
+# Original files, private notes, and unclassified material
 TEMP/
+_local/
+
+# Output from the Java quick start
+/java-out/
+
+# Local environment settings
+.env
+.env.local
+
+# Generated files from course exercises
+__pycache__/
+*.pyc
+*.class
+.ipynb_checkpoints/

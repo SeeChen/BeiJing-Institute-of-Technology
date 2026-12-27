@@ -41,7 +41,7 @@ public class MiniCCompiler {
 	MiniCCCfg optimizing = new MiniCCCfg();
 	MiniCCCfg codegen = new MiniCCCfg();
 	MiniCCCfg simulating = new MiniCCCfg();
-	
+
 	private void readConfig() throws ParserConfigurationException, SAXException, IOException{
 		DocumentBuilderFactory dbf = DocumentBuilderFactory.newInstance();
 		DocumentBuilder db = dbf.newDocumentBuilder();
@@ -61,7 +61,7 @@ public class MiniCCompiler {
 				scanning.type = temp.getAttribute("type");
 				scanning.path = temp.getAttribute("path");
 				scanning.skip = temp.getAttribute("skip");
-				
+
 			}
 			else if(name.equals("parse")) {
 				parsing.type = temp.getAttribute("type");
@@ -96,13 +96,13 @@ public class MiniCCompiler {
 			}
 		}
 	}
-	
+
 	public void run(String cFile) throws Exception{
-		
+
 		String filename = cFile;
-		
+
 		readConfig();
-		
+
 		// step 1: preprocess
 		if(pp.skip.equals("false")){
 			if(pp.type.equals("java")){
@@ -132,7 +132,7 @@ public class MiniCCompiler {
 			}
 			MiniCCUtil.createAndWriteFile(ppOutFile, src);
 		}
-		
+
 		// step 2: scan
 		if(scanning.skip.equals("false")){
 			if(scanning.type.equals("java")){
@@ -154,7 +154,7 @@ public class MiniCCompiler {
 				filename = scOutFile;
 			}
 		}
-		
+
 		// step 3: parser
 		if(parsing.skip.equals("false")){
 			if(parsing.type.equals("java")){
@@ -176,7 +176,7 @@ public class MiniCCompiler {
 				filename = pOutFile;
 			}
 		}
-		
+
 		// step 4: semantic
 		if(semantic.skip.equals("false")){
 			if(semantic.type.equals("java")){
@@ -220,7 +220,7 @@ public class MiniCCompiler {
 				filename = icOutFile;
 			}
 		}
-		
+
 		// step 6: optimization
 		if(optimizing.skip.equals("false")){
 			if(optimizing.type.equals("java")){
@@ -264,7 +264,7 @@ public class MiniCCompiler {
 				filename = cOutFile;
 			}
 		}
-		
+
 		// step 8: simulation
 		if(codegen.skip.equals("false")){
 			if(codegen.target.equals("mips")){
@@ -275,17 +275,17 @@ public class MiniCCompiler {
 				rs.run(filename);
 			}
 		}
-		
+
 	}
-	
+
 	private void run(String iFile, String oFile, String path) throws IOException{
-		//Runtime rt = Runtime.getRuntime();//鏍煎紡锛歟xe鍚� 杈撳叆鏂囦欢 杈撳嚭鏂囦欢
+		//Runtime rt = Runtime.getRuntime();// Executable, input file, output file / 可执行程序、输入文件、输出文件
 		ProcessBuilder pb = new ProcessBuilder(path, iFile, oFile);
-		
+
 		pb.redirectErrorStream(true);
 		pb.redirectOutput(ProcessBuilder.Redirect.INHERIT);
 		Process p = pb.start();
-		
+
 		try {
 			p.waitFor();
 		} catch (InterruptedException e) {
@@ -295,7 +295,7 @@ public class MiniCCompiler {
 		return;
 	}
 	private void runPy(String iFile, String oFile, String path) throws IOException{
-		PythonInterpreter pyi = new PythonInterpreter();//鏍煎紡锛歅ython鑴氭湰鍚� 杈撳叆鏂囦欢 杈撳嚭鏂囦欢
+		PythonInterpreter pyi = new PythonInterpreter();// Python script, input file, output file / Python 脚本、输入文件、输出文件
 		// DIRTY HACK! Apparently the retard who wrote this before don't know how to google.
 		pyi.exec("import sys\nsys.argv = ['<string>', \"" + MiniCCUtil.escape(iFile) + "\", \"" + MiniCCUtil.escape(oFile) + "\"]");
 		pyi.setOut(System.out);

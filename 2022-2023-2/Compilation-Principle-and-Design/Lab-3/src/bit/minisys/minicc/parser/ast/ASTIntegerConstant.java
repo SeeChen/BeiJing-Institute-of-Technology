@@ -2,12 +2,12 @@ package bit.minisys.minicc.parser.ast;
 
 import com.fasterxml.jackson.annotation.JsonTypeName;
 
-// ���ͳ���
+// Integer constant / 整数常量
 @JsonTypeName("IntegerConstant")
 public class ASTIntegerConstant extends ASTExpression{
 	public Integer value;
 	public Integer tokenId;
-	
+
 	public ASTIntegerConstant() {
 		super("IntegerConstant");
 	}

@@ -1,6 +1,6 @@
 # Web Development Basics / Web 开发基础
 
-[Course index / 课程索引](../../README.md) · 2021-2022-1
+[Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
 The 2021 short term included four labs. Labs 1 and 4 require a server with Classic ASP support.
 

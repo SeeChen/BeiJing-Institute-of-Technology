@@ -1,6 +1,6 @@
 # C Programming / C 语言程序设计
 
-[Course index / 课程索引](../../README.md) · 2020-2021-1
+[Year 1 · Term 1 / 大一上](../README.md) · [All terms / 全部学期](../../README.md)
 
 1. Open [Books](书籍/) for the fourth edition of the C textbook.
 2. Open the [exam paper](考试/考卷.doc) to review the questions.

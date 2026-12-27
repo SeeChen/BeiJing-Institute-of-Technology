@@ -7,8 +7,8 @@ import com.fasterxml.jackson.annotation.JsonTypeName;
 
 @JsonTypeName("CompoundStatement")
 public class ASTCompoundStatement extends ASTStatement{
-	public  List<ASTNode> blockItems; // ����ֻ���� ���� ���� �������
-	
+	public  List<ASTNode> blockItems; // Declarations and statements / 声明与语句
+
 	public ASTCompoundStatement() {
 		super("CompoundStatement");
 		this.blockItems = new ArrayList<ASTNode>();

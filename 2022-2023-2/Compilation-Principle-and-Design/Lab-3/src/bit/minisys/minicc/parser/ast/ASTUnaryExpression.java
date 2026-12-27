@@ -2,12 +2,12 @@ package bit.minisys.minicc.parser.ast;
 
 import com.fasterxml.jackson.annotation.JsonTypeName;
 
-// һԪ���ʽ�ڵ�
+// Unary expression / 一元表达式
 @JsonTypeName("UnaryExpression")
 public class ASTUnaryExpression extends ASTExpression{
 	public ASTToken op;
 	public ASTExpression expr;
-	
+
 	public ASTUnaryExpression() {
 		super("UnaryExpression");
 	}
@@ -20,5 +20,5 @@ public class ASTUnaryExpression extends ASTExpression{
 	public void accept(ASTVisitor visitor) throws Exception {
 		visitor.visit(this);
 	}
-	
+
 }

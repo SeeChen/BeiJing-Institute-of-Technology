@@ -1,6 +1,6 @@
 # Python Programming / Python 程序设计
 
-[Course index / 课程索引](../../README.md) · 2021-2022-1
+[Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
 1. Find the [Python123](https://python123.io/) title in [Code](Code/).
 2. If the title is absent, look for a similar problem.

@@ -1,6 +1,6 @@
 # Data Structures and Algorithm Design / 数据结构与算法设计
 
-[Course index / 课程索引](../../README.md) · 2021-2022-1
+[Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
 The [four C++ files](Code/) contain separate exercises. Files 001 and 003 contain two versions of the cafeteria problem. Compare their input formats.
 

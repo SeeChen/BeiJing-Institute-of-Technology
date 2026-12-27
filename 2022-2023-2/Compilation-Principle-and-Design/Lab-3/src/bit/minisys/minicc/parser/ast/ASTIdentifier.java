@@ -5,7 +5,7 @@ import com.fasterxml.jackson.annotation.JsonTypeName;
 
 //import bit.minisys.minicc.symbol.Symbol;
 
-// ��ʶ��
+// Identifier / 标识符
 @JsonTypeName("Identifier")
 public class ASTIdentifier extends ASTExpression{
 	public  String value;
@@ -15,7 +15,7 @@ public class ASTIdentifier extends ASTExpression{
 	public ASTIdentifier() {
 		super("Identifier");
 	}
-	
+
 	public ASTIdentifier(String value,Integer tokenId) {
 		super("Identifier");
 		this.value = value;

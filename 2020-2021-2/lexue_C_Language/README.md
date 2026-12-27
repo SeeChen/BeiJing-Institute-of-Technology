@@ -1,6 +1,6 @@
 # C Programming on Lexue / 乐学 C 语言
 
-[Course index / 课程索引](../../README.md) · 2020-2021-2
+[Year 1 · Term 2 / 大一下](../README.md) · [All terms / 全部学期](../../README.md)
 
 1. Find the exercise number in [Code](Code/).
 2. Open the corresponding C file.

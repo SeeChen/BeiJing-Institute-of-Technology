@@ -6,15 +6,15 @@ import com.fasterxml.jackson.annotation.JsonTypeName;
 
 @JsonTypeName("Program")
 public class ASTCompilationUnit extends ASTNode{
-	
-	public List<ASTNode> items; //  item ֻ����declaration �� functionDefine
-	
-	
+
+	public List<ASTNode> items; // Declarations and function definitions / 声明与函数定义
+
+
 	public ASTCompilationUnit() {
 		super("CompilationUnit");
 		this.items = new ArrayList<ASTNode>();
 	}
-	
+
 	public ASTCompilationUnit(List<ASTNode> items) {
 		super("Program");
 		this.items = items;
@@ -43,7 +43,7 @@ public class ASTCompilationUnit extends ASTNode{
 			return new ASTCompilationUnit(this.items);
 		}
 	}
-	
+
 	@Override
 	public void accept(ASTVisitor visitor) throws Exception {
 		visitor.visit(this);

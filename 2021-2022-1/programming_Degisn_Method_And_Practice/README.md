@@ -1,12 +1,12 @@
 # Programming Methods and Practice / 程序设计方法与实践
 
-[Course index / 课程索引](../../README.md) · 2021-2022-1
+[Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
-The [2021 short term exercises](Code/) use the original problem numbers. Select a C file by number or title. Some problems have similar titles.
+The [2021 short term exercises](Code/) use the original problem numbers. Select a C or C++ file by number or title. Some problems have similar titles.
 
 ## 中文说明
 
-[2021 年小学期练习](Code/)沿用原题号。按题号或标题选择 C 文件。部分题目名称相近。
+[2021 年小学期练习](Code/)沿用原题号。按题号或标题选择 C 或 C++ 文件。部分题目名称相近。
 
 <a id="description"></a>
 

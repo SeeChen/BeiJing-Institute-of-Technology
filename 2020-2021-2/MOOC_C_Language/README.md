@@ -1,13 +1,13 @@
 # MOOC C Programming / 慕课 C 语言
 
-[Course index / 课程索引](../../README.md) · 2020-2021-2
+[Year 1 · Term 2 / 大一下](../README.md) · [All terms / 全部学期](../../README.md)
 
 This folder contains exercises from the 14th session of the [BIT course](https://www.icourse163.org/course/BIT-20019).
 
 1. Select [Part I](Class_I/) or [Part II](Class_II/).
 2. Select the week in that folder.
 
-The week numbers can differ from the current course. Each part has a separate exam folder.
+The week numbers can differ from the current course. The two parts have separate exams. See [Exam I](Class_I/Exam/) and [Exam II](Class_II/Exam/).
 
 ## 中文说明
 
@@ -16,7 +16,7 @@ The week numbers can differ from the current course. Each part has a separate ex
 1. 选择[上册](Class_I/)或[下册](Class_II/)。
 2. 按周次查找练习。
 
-目录周次可能与当前课程不同。两册分别设有考试目录。
+目录周次可能与当前课程不同。考试目录分为[上册考试](Class_I/Exam/)和[下册考试](Class_II/Exam/)。
 
 <a id="description"></a>
 

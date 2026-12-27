@@ -1,6 +1,6 @@
 # Network and Information Security / 网络与信息安全
 
-[Course index / 课程索引](../../README.md) · 2022-2023-2
+[Year 3 · Term 2 / 大三下](../README.md) · [All terms / 全部学期](../../README.md)
 
 The project uses Java 8, Spring Boot, Thymeleaf, and MongoDB. It includes account and transfer pages.
 
@@ -8,7 +8,7 @@ The project uses Java 8, Spring Boot, Thymeleaf, and MongoDB. It includes accoun
 2. Check the dependencies in the [Maven configuration](NetworkSecurity/pom.xml).
 3. Compare the [page templates](NetworkSecurity/src/main/resources/templates/) with the [controllers](NetworkSecurity/src/main/java/com/SeeChen/NetworkSecurity/Controller/).
 
-Use test data only. The submission date in the PDF applies to spring 2023.
+The public PDF omits the contact address and submission examples. Use test data only. The submission date in the PDF applies to spring 2023.
 
 ## 中文说明
 
@@ -18,4 +18,4 @@ Use test data only. The submission date in the PDF applies to spring 2023.
 2. 在 [Maven 配置](NetworkSecurity/pom.xml)中查看依赖项。
 3. 对照[页面模板](NetworkSecurity/src/main/resources/templates/)和[控制器](NetworkSecurity/src/main/java/com/SeeChen/NetworkSecurity/Controller/)阅读代码。
 
-请仅使用测试数据。PDF 中的提交日期仅适用于 2023 年春季学期。
+公开版 PDF 已移除联系地址和文件命名示例。请仅使用测试数据。PDF 中的提交日期仅适用于 2023 年春季学期。

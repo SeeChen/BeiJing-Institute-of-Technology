@@ -1,6 +1,6 @@
 # C compiler messages / C 编译器提示
 
-[Lexue exercises / 乐学练习](README.md)
+[Lexue exercises / 乐学练习](README.md) · [Term / 学期](../README.md) · [All terms / 全部学期](../../README.md)
 
 Find a keyword from the first compiler message. Check the line number in your source file. The exact text can vary with the compiler.
 
