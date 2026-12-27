@@ -2,6 +2,19 @@
 
 [Year 1 · Term 1 / 大一上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Midterm calculations in the original handwriting / 期中手写解答](Reports/midterm-work.pdf) | PDF | Study copy / 公开副本 |
+| [Read the handwritten solutions · three calculations / 手写解答导读 · 三个算例](midterm-checks.pdf) | PDF | Adaptation / 改编 |
+
+Read the scanned calculations first. Use the second file to check the cancellations on each sheet. These are student solutions.
+
+先看手写解答，再用第二份文件核对每页的相消步骤。原稿为学生作答。
+
+## Course notes / 课程说明
+
 The autumn notes cover sequences and limits. The [reference folder](书籍/) contains *Ordinary Differential Equations* by V. I. Arnold.
 
 ## Check a limit / 验证极限

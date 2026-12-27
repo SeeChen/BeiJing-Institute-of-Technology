@@ -2,6 +2,18 @@
 
 [Year 4 · Term 1 / 大四上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Summaries, sampling and graph distances / 流摘要、抽样与图距离](streams-and-graphs.ipynb) | Jupyter | Adaptation / 改编 |
+
+Follow the five sections in lecture order. Check the exact sampling probabilities before you change the directed graph. Open the notebook in Jupyter. Run each cell in order with Python 3.9 or later.
+
+按讲次完成五节实验。核算抽样概率，再改变有向图的边。 用 Jupyter 打开笔记本，使用 Python 3.9 或更高版本按顺序运行。
+
+## Course notes / 课程说明
+
 The archive contains five lecture files dated October and November 2023. This index follows the lecture numbers.
 
 | Lecture / 讲次 | Focus / 主题 | Review question / 复习问题 |

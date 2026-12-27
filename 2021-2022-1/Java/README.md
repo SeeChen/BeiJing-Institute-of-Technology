@@ -2,7 +2,21 @@
 
 [Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
-The Java course ran in this term. This guide groups 36 chapters of supplementary examples by topic.
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [2021 project brief and a packaging exercise / 2021 年课设要求与打包练习](Practice/project-checklist.md) | Guide / 指南 | Adaptation / 改编 |
+| [An offline Java 8 reading log with a self-test / Java 8 离线阅读记录与自检](Practice/ReadingLog.java) | Java | New material / 新编 |
+| [74 lessons and the counts of matching Java sources / 74 节课与对应的 Java 源文件数](Practice/lesson-map.csv) | CSV | Index / 索引 |
+
+The lesson map counts 440 files across the original lecture examples. It is separate from the 36 chapters under src. The project checklist gives build and packaging commands for the new Java example.
+
+课程对照表按讲次统计本地的 440 个示例源码文件。这组资料与 src 下的 36 章分别编排。课设清单含新示例的编译和打包命令。
+
+## Course notes / 课程说明
+
+The Java course ran in this term. The src folder groups 36 chapters of supplementary examples by topic.
 The archive does not identify them as course submissions.
 
 本学期开设 Java 语言程序设计。这里按主题整理了 36 章补充示例。现有资料无法确认它们是课程提交件。

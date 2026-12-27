@@ -2,6 +2,18 @@
 
 [Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Conditional probability and sample means / 条件概率与样本均值](sampling.ipynb) | Jupyter | New material / 新编 |
+
+The notebook enumerates outcomes exactly. It compares draws with and without replacement. The textbook and its solutions remain local. Open the notebook in Jupyter. Run each cell in order with Python 3.9 or later.
+
+笔记本精确枚举抽样结果，比较放回和不放回两种方式。教材与配套解答保留在本地。 用 Jupyter 打开笔记本，使用 Python 3.9 或更高版本按顺序运行。
+
+## Course notes / 课程说明
+
 The local archive contains the fourth edition of the textbook and a separate solutions guide.
 
 ## Conditional probability / 条件概率

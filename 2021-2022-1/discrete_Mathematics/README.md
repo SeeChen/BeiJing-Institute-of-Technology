@@ -2,6 +2,19 @@
 
 [Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Research report template and worked example / 研究报告模板与示例](report-template.md) | Guide / 指南 | Adaptation / 改编 |
+| [Test a relation and its transitive closure / 检查关系性质与传递闭包](relation.py) | Python | New material / 新编 |
+
+Use the 2021 format notes to draft a report. Run `python relation.py` to check the three new pairs in the worked abstract.
+
+按 2021 年的格式说明练习写报告。运行 `python relation.py`，核对摘要示例中的三个新增有序对。
+
+## Course notes / 课程说明
+
 Select an exercise in [Code](Code/).
 
 | Topic / 主题 | File numbers / 文件编号 |

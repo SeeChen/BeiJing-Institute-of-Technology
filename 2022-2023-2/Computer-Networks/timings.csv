@@ -1,0 +1,8 @@
+parameter,value,sender_seconds,receiver_seconds
+loss_and_error_rate,0.0001,4,12
+loss_and_error_rate,0.001,7,15
+loss_and_error_rate,0.01,20,52
+window_size,4,8,19
+window_size,10,2,13
+window_size,20,113,128
+window_size,30,113,123

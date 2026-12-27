@@ -2,6 +2,18 @@
 
 [Year 3 · Term 2 / 大三下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Build a distributed index on paper and in code / 从分区到倒排索引](partitioned-index.ipynb) | Jupyter | Adaptation / 改编 |
+
+The example partitions four documents and replays one batch. All operations run in one Python process. Open the notebook in Jupyter. Run each cell in order with Python 3.9 or later.
+
+示例将四篇文档分区，并重放一个批次。全部操作在同一个 Python 进程中完成。 用 Jupyter 打开笔记本，使用 Python 3.9 或更高版本按顺序运行。
+
+## Course notes / 课程说明
+
 The spring 2023 lecture set has an introduction and ten chapters. The table groups related chapters.
 
 | Chapters / 章节 | Topic / 主题 | Review task / 复习任务 |

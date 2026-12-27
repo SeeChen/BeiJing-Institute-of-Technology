@@ -2,6 +2,18 @@
 
 [Year 3 · Term 2 / 大三下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Account and transfer pages · privacy test cases / 账户与转账页面的隐私测试用例](privacy-review.csv) | CSV | New material / 新编 |
+
+Use these fictional test cases when you prepare screenshots of the account and transfer pages. They contain no original account records.
+
+准备账户与转账页面截图时，可使用这些虚构测试用例。其中不含原账户记录。
+
+## Course notes / 课程说明
+
 The project uses Java 8, Spring Boot, Thymeleaf, and MongoDB. It includes account and transfer pages.
 
 1. Read the [project requirements](ProjectRequirements.pdf).

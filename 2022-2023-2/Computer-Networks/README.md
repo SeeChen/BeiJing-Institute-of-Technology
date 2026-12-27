@@ -2,6 +2,18 @@
 
 [Year 3 · Term 2 / 大三下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Project results and three network labs / 项目实测结果与三个网络实验](network-records.pdf) | PDF | Excerpt / 整理摘录 |
+| [Go-Back-N · seven recorded timing pairs / 回退 N 帧 · 七组计时数据](timings.csv) | CSV | Excerpt / 整理摘录 |
+| [Lab 7 · all twelve route observations from Table 4-16 / 实验七 · 表 4-16 的十二组路由观察值](route-updates.csv) | CSV | Excerpt / 整理摘录 |
+
+The timing table contains seven observations from the project report. The routing table records the twelve observations in Lab 7. The recovery entries with metric 16 match the original table. Treat the rows as recorded observations.
+
+项目计时表有 7 组记录。路由表保留实验七的 12 组观察，包括恢复后仍显示度量 16 的原始记录。请结合实验条件解读。
+
 ## Project 1. Go-Back-N / 项目一 回退 N 帧协议
 
 The original project transfers files over UDP. The public exercise runs in memory. It omits the original network addresses, logs and payloads.

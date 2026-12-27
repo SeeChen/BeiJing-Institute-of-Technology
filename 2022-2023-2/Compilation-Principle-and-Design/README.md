@@ -2,6 +2,21 @@
 
 [Year 3 · Term 2 / 大三下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Lab 8 · Code generation and test cases / 实验八 · 代码生成与测试](Reports/code-generation.pdf) | PDF | Study copy / 公开副本 |
+| [Lab 1 · Quicksort in five languages / 实验一 · 五种语言的快速排序](Reports/programming-languages.pdf) | PDF | Study copy / 公开副本 |
+| [Lab 3 · Lexical analysis / 实验三 · 词法分析](Reports/lexer.pdf) | PDF | Study copy / 公开副本 |
+| [Lab 6 · Semantic analysis / 实验六 · 语义分析](Reports/semantic-analysis.pdf) | PDF | Study copy / 公开副本 |
+
+The four reports preserve the lab sequence. Lab 8 replaces two terminal captures with their numeric results. For the source and build notes, use the lab table below.
+
+四份报告按实验编号对应源码。实验八的两张终端截图改为数值结果。源码入口与编译说明见下表。
+
+## Course notes / 课程说明
+
 | Lab / 实验 | Start here / 入口 | Main output / 主要结果 |
 | --- | --- | --- |
 | 1 | [Quicksort in five languages / 五种语言的快速排序](Lab-1/) | Timing observations / 计时观察 |

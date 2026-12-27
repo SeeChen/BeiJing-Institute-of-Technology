@@ -1,0 +1,9 @@
+case,screen,fixture,expected_public_output,中文核对项
+A1,Account,Demo A has a contact field,Show a public alias in the sample. Omit the contact field.,示例只保留公开别名，去掉联系方式。
+A2,Account,Demo B has an optional blank field,Display an empty value. Do not copy the previous record.,空字段保持为空，避免沿用上一条记录。
+A3,Account,A demo profile has a local portrait,Use a neutral placeholder in a public screenshot.,公开截图使用中性占位图。
+T1,Transfer,A fictional amount has two decimal places,Keep the unit and two decimal places. Replace party names with A and B.,保留单位及两位小数。双方名称改为甲乙。
+T2,Transfer,A private memo contains free text,Omit the memo from the public example.,公开示例删除自由文本备注。
+T3,Transfer,A sample record has a long internal reference,Use a short local label such as T3 in the report.,报告只使用 T3 等本地短标识。
+R1,Report,A chart contains four demo transfers,Reconcile the chart total with the four simulated amounts.,核对图表总额与四条模拟金额之和。
+R2,Report,A review copy has comments or author details,Export only the approved content. Recheck the exported copy.,只导出审核通过的正文，并复查导出副本。

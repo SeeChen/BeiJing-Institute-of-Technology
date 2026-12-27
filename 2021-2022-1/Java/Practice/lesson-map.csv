@@ -1,0 +1,75 @@
+lesson,topic,课件主题,local_java_sources
+1.1,Course guide,《Java语言程序设计》课程说明,0
+1.2,Development environment,搭建Java技术开发与学习基础环境,0
+1.3,IntelliJ setup,配置IntelliJ,0
+1.4,First application,开发第一个Java程序,2
+2.1,Java and other languages,Java与其他计算机语言,0
+2.2,Language history,Java语言演进史,0
+2.3,Introduction to Java,初识Java,0
+3.1,Application structure,Java Application基础,3
+3.2,"Constants, variables and data types",常量、变量与数据类型,2
+3.3,Operators and expressions,运算符与表达式,2
+3.4,Basic syntax,通过示例学Java基础语法,7
+3.5,Control flow,程序流程控制,4
+3.6,Methods,方法的定义与使用,8
+3.7,Recursion,神奇的递归,1
+4.1,Classes and objects,类与对象,6
+4.2,Packages,Package,2
+4.3,Components,Java 组件化开发,5
+4.4,Strings,字符串的那些事儿,6
+4.5,Arrays,数组,14
+4.6,Inheritance,继承,4
+4.7,Abstract classes and interfaces,抽象类与接口,4
+4.8,Polymorphism,多态,8
+5.1,Exceptions,异常处理,12
+5.2,Generics,泛型程序设计,6
+5.3,Inner classes,内部类,7
+5.4,Object-oriented practice,面向对象编程基本技能,8
+5.5,Data structures and algorithms,数据结构与算法的Java实现,12
+5.6,Collection interfaces,JDK中的对象集合与相关接口,5
+5.7,"Lists, stacks and queues",List、Stack和Queue,8
+5.8,Maps,使用 Map 集合,7
+5.9,Sets,Set,8
+5.10,Collection operations,Collection Methods,11
+6.1,Functional programming,函数式编程概述,4
+6.2,Lambda expressions,Lambda 表达式是什么,1
+6.3,Functional interfaces,函数式接口,2
+6.4,Lambda syntax,掌握 Lambda 表达式基础语法,7
+6.5,Method references,方法引用,4
+6.6,JDK functional interfaces,JDK 中的函数式接口,4
+6.7,Stream API,Stream API 概述,4
+6.8,Create streams,流的创建,6
+6.9,Stream operations,流的基本操作,12
+7.1,Modular programs,Java 模块化开发概述,0
+7.2,Modular JDK,模块化后的 JDK,0
+7.3,First module,初试 Java 模块化开发,4
+7.4,Transitive dependencies and aggregators,模块的传递性与聚合模块,13
+7.5,Modules in IntelliJ,IntelliJ 模块化开发实战,5
+7.6,Modules and ServiceLoader,Java 模块与 Service Loader,11
+8.01,Introduction to JavaFX,JavaFX 简介,0
+8.02,JavaFX environment,搭建 JavaFX 学习与开发环境,0
+8.03,Design tools and packaging,JavaFX 可视化设计工具与打包部署,3
+8.04,Programming model,JavaFX 基础编程模型,6
+8.05,MVC in JavaFX,JavaFX 应用的 MVC 架构,3
+8.06,Events,JavaFX 事件响应,5
+8.07,Styles,使用 JavaFX 样式,4
+8.08,Controls,UI 控件,13
+8.09,2D drawing,二维绘图,10
+8.10,Multiple windows,JavaFX 多窗体开发技术,6
+8.11,JavaBeans,JavaBean 基础,2
+8.12,Property basics,JavaFX Bean Property 基础,1
+8.13,Implement a property,编写 JavaFX Bean Property,5
+8.14,Data binding,JavaFX 数据绑定技术,14
+8.15,Background tasks,JavaFX 多线程基础,5
+9.1,Threads,多线程技术基础,9
+9.2,Executors,Java 线程执行框架,7
+9.3,Synchronization,线程同步,36
+9.4,Thread exercises,多线程部分练习手册,0
+10.1,Reflection,Java 反射技术基础,17
+10.2,Annotations,注解,9
+10.3,Dates and time,日期与时间处理,8
+10.4,SQLite,SQLite 基础,1
+10.5,JDBC,JDBC 技术基础,8
+10.6,JUnit,JUnit 基础教程,6
+10.7,Files and directories,Java 文件与文件夹操作,8
+10.8,I/O streams,Java IO 流,15

@@ -2,6 +2,19 @@
 
 [Year 2 · Term 2 / 大二下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Reproduce the four plans and check all 1,035 pairs / 复现四个方案，核对 1,035 对店址](locations.py) | Python | Adaptation / 改编 |
+| [Campus grid · four residences and two initial sites / 校园网格 · 四栋宿舍与两个初始店址](campus.csv) | CSV | Excerpt / 整理摘录 |
+
+Run `python locations.py` with campus.csv in this folder. The lecture sequence reaches 11. Checking all 1,035 pairs gives a minimum total distance of 9.
+
+保持 campus.csv 与程序同目录，运行 `python locations.py`。课堂路径停在总距离 11。逐一核对 1,035 对位置，最小总距离为 9。
+
+## Course notes / 课程说明
+
 The first lecture uses a campus location problem. Each residence needs access to a nearby shop.
 
 ## Compare two plans / 比较两个方案

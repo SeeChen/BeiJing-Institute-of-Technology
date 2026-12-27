@@ -1,0 +1,13 @@
+router,poison_reverse,link_event,reported_metric,reported_updates
+A,off,down,16,7
+A,off,up,3,1
+A,on,down,16,1
+A,on,up,16,0
+B,off,down,16,7
+B,off,up,2,1
+B,on,down,16,1
+B,on,up,16,0
+C,off,down,16,7
+C,off,up,1,1
+C,on,down,16,1
+C,on,up,16,0

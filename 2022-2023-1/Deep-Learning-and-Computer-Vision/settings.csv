@@ -1,0 +1,3 @@
+notebook,width,height,buffer_size,batch_size,cycle_weight,epochs
+A,256,256,1000,1,10,40
+B,256,256,1000,1,10,5

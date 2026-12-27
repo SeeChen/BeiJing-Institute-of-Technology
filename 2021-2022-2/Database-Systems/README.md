@@ -2,6 +2,20 @@
 
 [Year 2 · Term 2 / 大二下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [From the ER diagram to a working SQLite database / 从手绘 ER 图到 SQLite 数据库](enrollment.sql) | SQL | Adaptation / 改编 |
+| [Short answers, ER diagram and table definitions / 简答、手绘 ER 图与建表草稿](Reports/database-work.pdf) | PDF | Study copy / 公开副本 |
+| [Run the queries and test the constraints / 执行查询并测试约束](verify.py) | Python | New material / 新编 |
+
+Run `python verify.py`. It loads enrollment.sql into memory. The study schema stores each score on an enrollment. All rows are fictional.
+
+运行 `python verify.py`，程序将 enrollment.sql 读入内存。学习版把成绩放在选课关系上。数据均为虚构。
+
+## Course notes / 课程说明
+
 The June notes cover normal forms, relational operations, transactions and logs.
 
 ## Review exercise / 复习练习

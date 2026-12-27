@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draw three views of a stepped block / 阶梯块的三视图</title>
+<style>
+:root{color-scheme:light;--ink:#142f49;--teal:#105f5c;--paper:#fff;--line:#b8cbcf}
+*{box-sizing:border-box}body{background:#eef3f4;margin:0;color:var(--ink);font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1030px;margin:2rem auto;padding:30px clamp(16px,4vw,50px);background:var(--paper);border-top:6px solid var(--teal)}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--teal);font-size:.9rem;font-weight:650}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.03em;margin:1.4rem 0 .1rem;line-height:1.16}
+h2{color:var(--teal);font-size:1.15rem;margin:1.5rem 0 .4rem}
+.subtitle{font-weight:650;font-size:1.1rem;color:var(--teal);margin:0 0 1rem}
+p{margin:.25rem 0}p[lang]{color:#39536a;font-size:.95rem}
+fieldset{border:1px solid var(--line);margin:1.3rem 0;padding:.9rem 1.1rem}
+legend,summary{color:var(--teal);font-weight:650}summary{cursor:pointer;min-height:36px}
+input,select,button{font:inherit;accent-color:var(--teal);max-width:100%}
+button{border:1px solid var(--teal);border-radius:5px;cursor:pointer;background:var(--teal);color:white;padding:.43rem .88rem;font-weight:600}
+button.secondary{color:var(--teal);background:white}
+input:not([type=range]),select{background:white;color:var(--ink);padding:.45rem;border:1px solid #79939d;border-radius:4px}
+output{font-variant-numeric:tabular-nums;font-weight:650;color:var(--teal)}
+label{display:block;font-size:.95rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}
+.actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin:.9rem 0}
+details{border-top:1px solid var(--line);padding-top:1rem;margin-top:1.2rem}
+svg{max-width:100%;height:auto;display:block;margin:auto}
+:focus-visible{outline:3px solid #ef9d3c;outline-offset:3px}
+@media (max-width:760px){main{margin:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{main{padding:0;margin:0 auto}body{background:white;font-size:10pt}button{display:none}fieldset{break-inside:avoid}}
+input[type=range]{width:100%;display:block;margin-top:9px} #formula{font-weight:600} fieldset .actions{margin-bottom:0} #answer{width:7.5em}
+</style>
+</head><body><main>
+<header><span>Engineering Drawing C / 工程制图 C</span><span>2020-2021-1</span></header>
+<h1>Draw three views of a stepped block</h1><p class="subtitle" lang="zh-CN">阶梯块的三视图</p>
+<noscript>Enable JavaScript for this offline exercise. / 此离线练习需要启用 JavaScript。</noscript>
+
+<p>Set the dimensions in millimeters. Sketch each view on paper. Show the views to check your drawing.</p>
+<p lang="zh-CN">调整尺寸，单位为毫米。先在纸上画出三视图，再显示投影进行核对。</p>
+<fieldset><legend>Dimensions / 尺寸</legend>
+<div class="grid">
+<label>Width / 宽 W　<output id="ow"></output><input id="w" type="range" min="45" max="90" step="5" value="60"></label>
+<label>Depth / 深 D　<output id="od"></output><input id="d" type="range" min="20" max="50" step="5" value="35"></label>
+<label>Height / 高 H　<output id="oh"></output><input id="h" type="range" min="25" max="55" step="5" value="40"></label>
+<label>Step width / 台宽 S　<output id="os"></output><input id="s" type="range" min="10" max="35" step="5" value="20"></label>
+</div>
+<div class="actions"><span>Base thickness / 底厚 T = 15 mm</span><button id="reveal" aria-pressed="false">Show views / 显示投影</button><button class="secondary" id="reset">Reset / 重置</button></div>
+</fieldset>
+<svg viewBox="0 0 860 514" role="img" aria-label="Stepped block with the front, top and right views / 阶梯块与主视图、俯视图和右视图">
+<defs><pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" stroke="#e6eeee" fill="none"/></pattern></defs>
+<rect width="860" height="514" fill="url(#grid)"/>
+<path d="M430 0V514M0 257H860" stroke="#becfcf"/>
+<g font-size="17" font-weight="600" fill="#214460">
+<text x="22" y="28">Front / 主视图</text><text x="462" y="28">From the right / 右视图</text>
+<text x="22" y="287">Top / 俯视图</text><text x="462" y="287">Axonometric / 轴测示意</text>
+</g>
+<g id="object"></g><g id="views"></g><g id="blanks" font-size="22" text-anchor="middle" fill="#527479">
+<text x="214" y="145">W × H</text><text x="645" y="145">D × H</text><text x="214" y="410">W × D</text></g>
+</svg>
+<h2>Check the volume / 核对体积</h2>
+<p>Add the volume of the base to the volume of the raised portion.</p>
+<p lang="zh-CN">把底座体积与上方凸台体积相加。凸台贯穿整个深度。</p>
+<form id="volumeForm" class="actions"><label>V (mm³) <input type="number" min="1" step="1" id="answer" required></label>
+<button>Check / 检查</button><output id="feedback" aria-live="polite"></output></form>
+<details id="solution"><summary>Worked answer / 参考解答</summary>
+<p id="formula"></p>
+<p>In the front view, draw the vertical step at S. In the top view, extend it through the depth. In the right view, place the horizontal edge at T.</p>
+<p lang="zh-CN">主视图的竖直台阶位于 S 处。俯视图中这条边贯穿全深。右视图的水平分界线距底面 T。</p></details>
+</main><script>
+"use strict";
+
+const get = id => document.getElementById(id);
+let revealed = false;
+let volume = 0;
+const values = ['w','d','h','s'];
+function draw() {
+  const [w,d,h,s] = values.map(id => {
+    const value = Number(get(id).value);
+    get('o'+id).textContent = value;
+    return value;
+  });
+  const t = 15;
+  const project = ([x,y,z]) => [552+2.14*x+1.65*y,427+.79*x-.64*y-1.55*z];
+  const face = (points,fill) => '<polygon points="'+points.map(project).map(pair=>pair.join(',')).join(' ')+'" fill="'+fill+'" stroke="#173d50" stroke-width="2" stroke-linejoin="round"/>';
+  get('object').innerHTML =
+    face([[0,0,h],[s,0,h],[s,d,h],[0,d,h]],'#e0f1ec')+
+    face([[s,0,t],[w,0,t],[w,d,t],[s,d,t]],'#e0f1ec')+
+    face([[s,0,t],[s,d,t],[s,d,h],[s,0,h]],'#47968f')+
+    face([[w,0,0],[w,d,0],[w,d,t],[w,0,t]],'#47968f')+
+    face([[0,0,0],[w,0,0],[w,0,t],[s,0,t],[s,0,h],[0,0,h]],'#99cdc4');
+  const scale=3.35, left=215-w*scale/2, side=645-d*scale/2;
+  const front=[['M',0,0],['L',w,0],['L',w,-t],['L',s,-t],['L',s,-h],['L',0,-h]].map(p=>p.join(' ')).join(' ')+'Z';
+  const frame = (x,y,path) => '<path transform="translate('+x+' '+y+') scale('+scale+')" d="'+path+'" fill="none" stroke="#123e59" stroke-width=".76" stroke-linejoin="round"/>';
+  get('views').innerHTML=frame(left,231,front)+
+    frame(left,310,'M0 0h'+w+'v'+d+'H0Z M'+s+' 0v'+d)+
+    frame(side,231,'M0 0h'+d+'v-'+h+'H0Z M0 -'+t+'h'+d);
+  volume = d*(w*t+s*(h-t));
+  get('formula').textContent = 'V = D × [W × T + S × (H − T)] = '+d+' × ['+w+' × 15 + '+s+' × ('+h+' − 15)] = '+volume+' mm³';
+  get('answer').value=''; get('feedback').textContent='';
+  get('solution').open=false;
+  display();
+}
+function display() {
+  get('views').style.display = revealed?'':'none';
+  get('blanks').style.display = revealed?'none':'';
+  get('reveal').textContent = revealed?'Hide views / 隐藏投影':'Show views / 显示投影';
+  get('reveal').setAttribute('aria-pressed',String(revealed));
+}
+for (const id of values) get(id).addEventListener('input',draw);
+get('reveal').onclick = () => {revealed=!revealed;display();};
+get('reset').onclick = () => {for(const id of values)get(id).value=get(id).defaultValue; revealed=false; draw();};
+get('volumeForm').onsubmit = event => {
+  event.preventDefault();
+  get('feedback').textContent = Number(get('answer').value)===volume?'Correct / 正确':'Check the step height H − T. / 核对凸台高度 H − T。';
+};
+draw();
+
+</script></body></html>

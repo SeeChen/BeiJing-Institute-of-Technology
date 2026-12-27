@@ -2,6 +2,18 @@
 
 [Year 3 · Term 1 / 大三上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Image lab notes · two problems in the archived code / 图像实验笔记 · 原代码中的两个问题](lab-notes.pdf) | PDF | Adaptation / 改编 |
+
+The original reports describe a color display problem and a shift in the reconstructed image. Use the examples below to check both explanations.
+
+原实验报告记录显示颜色异常与图像还原偏移。阅读笔记后用下方程序核对原因。
+
+## Course notes / 课程说明
+
 The public programs use small arrays in place of the original photographs. They require Python 3 and NumPy 1.17 or later.
 
 | Lab / 实验 | Program / 程序 | Check / 检查 |

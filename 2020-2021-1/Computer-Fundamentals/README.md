@@ -2,8 +2,19 @@
 
 [Year 1 · Term 1 / 大一上](../README.md) · [All terms / 全部学期](../../README.md)
 
-The January 2021 record concerns exam conduct. The archive contains no question paper or solutions for this subject.
+## Study files / 学习资料
 
-## 中文说明
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Build an eight-bit number / 组合一个八位二进制数](encoding.html) | HTML | New material / 新编 |
+| [Exam preparation and file checks / 考前准备与文件核对](exam-preparation.pdf) | PDF | Adaptation / 改编 |
 
-2021 年 1 月的材料涉及考试纪律。现有资料没有这门课的试卷或答案。
+The archive has an exam conduct sheet. The bit exercise and file questions are new practice materials. Download the HTML file and open it in your browser. It works offline.
+
+存档中有考试纪律说明。位运算和文件题均为新编练习。 下载 HTML 文件，用浏览器打开即可离线练习。
+
+## Course notes / 课程说明
+
+The archived sheet has no original exam questions or solutions.
+
+原始考试说明不含试题或答案。

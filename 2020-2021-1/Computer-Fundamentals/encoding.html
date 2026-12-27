@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build an eight-bit number / 组合一个八位二进制数</title>
+<style>
+:root{color-scheme:light;--ink:#142f49;--teal:#105f5c;--paper:#fff;--line:#b8cbcf}
+*{box-sizing:border-box}body{background:#eef3f4;margin:0;color:var(--ink);font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1030px;margin:2rem auto;padding:30px clamp(16px,4vw,50px);background:var(--paper);border-top:6px solid var(--teal)}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--teal);font-size:.9rem;font-weight:650}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.03em;margin:1.4rem 0 .1rem;line-height:1.16}
+h2{color:var(--teal);font-size:1.15rem;margin:1.5rem 0 .4rem}
+.subtitle{font-weight:650;font-size:1.1rem;color:var(--teal);margin:0 0 1rem}
+p{margin:.25rem 0}p[lang]{color:#39536a;font-size:.95rem}
+fieldset{border:1px solid var(--line);margin:1.3rem 0;padding:.9rem 1.1rem}
+legend,summary{color:var(--teal);font-weight:650}summary{cursor:pointer;min-height:36px}
+input,select,button{font:inherit;accent-color:var(--teal);max-width:100%}
+button{border:1px solid var(--teal);border-radius:5px;cursor:pointer;background:var(--teal);color:white;padding:.43rem .88rem;font-weight:600}
+button.secondary{color:var(--teal);background:white}
+input:not([type=range]),select{background:white;color:var(--ink);padding:.45rem;border:1px solid #79939d;border-radius:4px}
+output{font-variant-numeric:tabular-nums;font-weight:650;color:var(--teal)}
+label{display:block;font-size:.95rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}
+.actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin:.9rem 0}
+details{border-top:1px solid var(--line);padding-top:1rem;margin-top:1.2rem}
+svg{max-width:100%;height:auto;display:block;margin:auto}
+:focus-visible{outline:3px solid #ef9d3c;outline-offset:3px}
+@media (max-width:760px){main{margin:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{main{padding:0;margin:0 auto}body{background:white;font-size:10pt}button{display:none}fieldset{break-inside:avoid}}
+#bits{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:1.4rem 0}#bits button{padding:.6rem 0;font-size:1.3rem}#bits small{font-size:.78rem}#bits button[aria-pressed=false]{background:white;color:#285163}#sum{margin:1.4rem 0 .6rem} .grid output{font:600 1.45rem/1.8 Consolas,monospace}
+</style>
+</head><body><main>
+<header><span>Computer Fundamentals / 计算机基础</span><span>2020-2021-1</span></header>
+<h1>Build an eight-bit number</h1><p class="subtitle" lang="zh-CN">组合一个八位二进制数</p>
+<noscript>Enable JavaScript for this offline exercise. / 此离线练习需要启用 JavaScript。</noscript>
+
+<p>Choose the bits that give the target value. Each button shows a bit and its weight. This new exercise uses unsigned integers.</p>
+<p lang="zh-CN">选择各位，使其总和等于目标值。每个按钮显示位值和权重。本练习为新编，采用无符号整数。</p>
+<fieldset><legend>Challenge / 挑战</legend>
+<div class="actions"><label>Target / 目标值 <select id="target"><option>45</option><option>90</option><option>128</option><option>165</option><option>255</option><option>0</option></select></label>
+<button class="secondary" id="clear">Clear / 清零</button>
+<button class="secondary" id="invert">Invert / 全部取反</button></div>
+<div id="bits"></div>
+<div class="grid" aria-live="polite">
+<div>Binary / 二进制<br><output id="bin"></output></div>
+<div>Decimal / 十进制<br><output id="dec"></output></div>
+<div>Hexadecimal / 十六进制<br><output id="hex"></output></div></div>
+<p id="sum"></p><output id="result"></output>
+</fieldset>
+<h2>Try two inputs / 比较两个输入</h2>
+<p>Make 45. Invert every bit. Why do the two decimal values add up to 255?</p>
+<p lang="zh-CN">先组合 45。将所有位取反，解释为什么两次十进制数的和为 255。</p>
+<details><summary>Show the calculation / 查看计算</summary>
+<p>45 = 32 + 8 + 4 + 1 = 00101101₂ = 2D₁₆. Its complement is 11010010₂ = 210. Each bit contributes its weight to exactly one of the two numbers.</p>
+<p lang="zh-CN">45 的二进制为 00101101，十六进制为 2D。按位取反后得到 210。每个权重都恰好出现一次，总和为 255。</p></details>
+<h2>Storage exercise / 存储练习</h2>
+<p>Each value occupies one byte. How many kibibytes do 3,072 values occupy without a header?</p>
+<p lang="zh-CN">每个数占一个字节。不计文件头，3,072 个数占多少 KiB？</p>
+<details><summary>Answer / 答案</summary><p>3,072 bytes ÷ 1,024 bytes per KiB = 3 KiB.</p>
+<p lang="zh-CN">每 KiB 有 1,024 字节，因此共占 3 KiB。</p></details>
+
+</main><script>
+"use strict";
+
+const el = id => document.getElementById(id);
+const weights = [128,64,32,16,8,4,2,1];
+let current = 0;
+const bits = weights.map(weight => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.setAttribute('aria-label','Weight / 权重 '+weight);
+  button.onclick = () => {current ^= weight;show();};
+  el('bits').append(button);
+  return button;
+});
+function show() {
+  const string = current.toString(2).padStart(8,'0');
+  bits.forEach((button,i) => {
+    button.setAttribute('aria-pressed',String(string[i] === '1'));
+    button.innerHTML = '<b>'+string[i]+'</b><br><small>'+weights[i]+'</small>';
+  });
+  el('bin').textContent=string;
+  el('dec').textContent=current;
+  el('hex').textContent=current.toString(16).toUpperCase().padStart(2,'0');
+  const selected=weights.filter(w => current & w);
+  el('sum').textContent=(selected.join(' + ')||'0')+' = '+current;
+  el('result').textContent=current===Number(el('target').value)?'Correct / 正确':'Difference / 与目标相差 '+Math.abs(current-Number(el('target').value));
+}
+el('target').onchange=show;
+el('clear').onclick=()=>{current=0;show();};
+el('invert').onclick=()=>{current^=255;show();};
+show();
+
+</script></body></html>

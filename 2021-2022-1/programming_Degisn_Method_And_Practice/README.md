@@ -2,6 +2,20 @@
 
 [Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Compare DFS and BFS on the two original examples / 用原样例比较深度优先和广度优先搜索](search.cpp) | C++ | Adaptation / 改编 |
+| [Graph input · ten edges from exercise 1003 / 练习 1003 的十条边](graph.txt) | TXT | Excerpt / 整理摘录 |
+| [Maze input from exercise 1004 / 练习 1004 的迷宫输入](maze.txt) | TXT | Excerpt / 整理摘录 |
+
+Exercise 1003 lists ten edges. Its comment gives a count of eleven. The public input uses the ten listed edges. Compile with `g++ -std=c++11 search.cpp -o search`. Run `./search` in this folder. Expect distances 4 and 9.
+
+练习 1003 的注释写了 11 条边，实际列出 10 条。公开输入采用实际列出的 10 条。在本目录执行 `g++ -std=c++11 search.cpp -o search` 和 `./search`。两题距离分别为 4 和 9。
+
+## Course notes / 课程说明
+
 The [2021 short term exercises](Code/) use the original problem numbers. Select a C or C++ file by number or title. Some problems have similar titles.
 
 ## 中文说明

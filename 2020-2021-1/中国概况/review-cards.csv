@@ -1,0 +1,16 @@
+archive_unit,files,topic,主题,question,思考题,answer,参考答案
+01,11,Geography,地理,"Sort a mountain range, a province and a terrace by type.",按类型区分山脉、省份和梯田。,"Physical feature, administrative unit, human-made landscape.",自然地貌、行政区划、人造景观。
+02,17,History,历史,How would you order events on a timeline?,怎样把历史事件放进时间轴？,Record dates first. Give separate evidence for a causal link.,先标注时间，另列因果关系的证据。
+03,10,Philosophy,哲学,How can you explain the idea of li in a concrete setting?,如何用具体情境解释礼？,"Name a practice, its participants and the relationship it expresses.",说明一种礼仪、参与者以及它表达的关系。
+04,5,Religion,宗教,Which two questions distinguish the origin of Buddhism from its arrival in China?,区分佛教起源与传入中国，应分别问什么？,Ask where it began and which routes carried it to China.,分别考查起源地和传播路线。
+05,7,State governance,国家治理,Which details help you describe an institution?,介绍机构时需列出哪些信息？,"Record the period, responsibilities and the limits of its authority.",列出历史时期、职责与权限范围。
+06,13,Literature and art,文学与艺术,How can one topic occur in poetry and drama?,同一主题如何在诗歌与戏剧中呈现？,Compare the speaker in a poem with speakers and actions on stage.,比较诗中叙述者与舞台上的人物、动作。
+07,6,Language,语言,What changes between speech and writing?,口语转为书面语时发生了什么变化？,Compare pauses with punctuation and sound with written forms.,比较停顿和标点、语音和文字。
+08,8,Calligraphy and painting,书法与绘画,What should you record before comparing two scripts?,比较书体前应先记录什么？,"Use the same character. Mark stroke shape, spacing and balance.",选取相同的字，标记笔画、间距与重心。
+09,6,Digital economy,数字经济,Trace one order from a form to a delivery record.,从表单追踪一笔订单到交付记录。,"Identify the item, status and time of each change. Use fictional data.",列出对象、状态和变化时间，使用虚构数据。
+10,11,Science and technology,科技,How can you compare two computer performance figures?,怎样比较两个计算机性能数据？,"Check the task, units, test date and measurement method.",核对任务、单位、测试日期和测量方法。
+11,4,Education,教育,Compare two course plans in a table.,如何用表格比较两份课程方案？,"Use columns for entry level, learning outcomes and assessment.",按入学基础、学习目标与考核方式分列。
+12,10,Health and culture,医疗卫生与文化,How should you read a historical account of a practice?,如何研读对传统做法的历史叙述？,"Record its time, place and source. Separate historical description from evidence of effects.",记录时间、地点和来源，区分历史描述与效果证据。
+13,7,Sport and wushu,体育与武术,How could you document a sequence for a class presentation?,如何为课堂展示记录一套动作？,"Use a sequence number, a description and a viewing angle for each step.",给每一步记录序号、动作描述与观察角度。
+15,11,Historical and cultural heritage,历史文化遗产,What can a palace plan show?,宫殿平面图能说明什么？,"Trace the spatial order of gates, courtyards and halls.",从图中追踪门、院与殿的空间顺序。
+16,12,Intangible cultural heritage,非物质文化遗产,How does a weaving skill differ from a piece of brocade?,如何区分织造技艺与一件织锦？,Describe the steps and transmission of the skill separately from the finished object.,分别记录技艺步骤、传承过程和实物成品。

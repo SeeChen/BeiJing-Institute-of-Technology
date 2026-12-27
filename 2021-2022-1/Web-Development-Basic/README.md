@@ -2,6 +2,18 @@
 
 [Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Filter a course catalog / 用表单筛选课程目录](catalog.html) | HTML | New material / 新编 |
+
+Try the offline example before the older server labs. Filter by CSS, switch the level and reset the form. Download the HTML file and open it in your browser. It works offline.
+
+先做离线示例，再查看早期服务器实验。输入 CSS，切换难度，然后重置表单。 下载 HTML 文件，用浏览器打开即可离线练习。
+
+## Course notes / 课程说明
+
 The 2021 short term included four labs. Labs 1 and 4 require a server with Classic ASP support.
 
 | Lab / 实验 | Entry file / 入口文件 | Original preview / 原演示 |

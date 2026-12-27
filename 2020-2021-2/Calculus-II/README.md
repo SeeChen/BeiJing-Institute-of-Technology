@@ -2,6 +2,18 @@
 
 [Year 1 · Term 2 / 大一下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Four spring assignments with worked solutions / 四次春季作业与解答](spring-problems.pdf) | PDF | Adaptation / 改编 |
+
+The four examples use expressions from the March and April 2021 assignments. The solutions show each calculation in English and Chinese.
+
+四道算例选用 2021 年三、四月的作业表达式。解题过程含中英文说明。
+
+## Course notes / 课程说明
+
 The spring notes start with infinite series. This guide uses a geometric series to compare a term with a partial sum.
 
 | Number of terms / 项数 | Last term / 末项 | Partial sum / 部分和 |

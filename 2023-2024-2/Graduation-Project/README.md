@@ -2,6 +2,18 @@
 
 [Year 4 · Term 2 / 大四下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Editable thesis template with a contents field / 可编辑论文模板，含目录域](writing-template.docx) | DOCX | Adaptation / 改编 |
+
+The editable practice copy uses page dimensions and paragraph styles from the archived template. It has a contents field and bilingual prompts. Check the current requirements before formal submission.
+
+可编辑练习稿沿用存档模板的页面尺寸和段落样式，含目录域与双语提示。正式提交前请核对当期要求。
+
+## Course notes / 课程说明
+
 This guide refers to the March 2023 undergraduate thesis template in the spring 2024 archive. The source is a template. No completed thesis accompanies it.
 
 ## Check the document / 文档检查

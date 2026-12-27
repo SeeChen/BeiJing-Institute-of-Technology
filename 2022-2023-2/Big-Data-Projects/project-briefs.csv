@@ -1,0 +1,21 @@
+brief,topic,原题主题,test,建议验收项
+1,Image sharing,图片共享工具,Check whether a withdrawn image still appears in a shared list.,核对撤回后共享列表是否继续显示图片。
+2,Personal blog,个人博客,Distinguish drafts from published posts.,区分草稿与公开文章。
+3,Comments,评论系统,Keep replies attached to the correct parent.,检查回复对应的上级评论。
+4,Distributed files,分布式文件系统,Compare a file manifest with its available parts.,对照文件清单与当前可用分块。
+5,Auction,电子拍卖系统,Reject a bid after the simulated closing time.,拒绝模拟截止时刻之后的出价。
+6,Voting,电子投票系统,Count each eligible mock ballot once.,每张符合条件的模拟选票只计一次。
+7,Settlement,金融交易清算系统,Reconcile the sums of two fictional ledgers.,核对两份虚构台账的汇总数。
+8,Anonymous chat,匿名聊天室,Use temporary display labels in a local mock-up.,在本地原型中使用临时显示名。
+9,Document register,单据管理系统,Keep earlier revisions readable.,保留可查阅的历史版本。
+10,Product history,商品溯源系统,Order the events for one sample item.,排列一件样品的流转事件。
+11,Enrollment records,学籍管理系统,Track a change of status with test identifiers.,用虚构标识追踪学籍状态变更。
+12,Library loans,图书借阅系统,Reject a second active loan for the same copy.,阻止同一册图书重复借出。
+13,Evidence register,存证系统,Compare the original entry with a later correction.,比较原始记录与更正记录。
+14,Digital rights,数字版权系统,Distinguish ownership from a time-limited permission.,区分所有权与限期使用授权。
+15,Encyclopedia,百科系统,Restore one previous revision in a sample entry.,在示例条目中恢复一个历史版本。
+16,Questions and answers,问答系统,Check that a selected answer belongs to its question.,核对选中的回答属于相应问题。
+17,Data browser,数据浏览器,Preserve the filter when the reader changes page.,换页时保留筛选条件。
+18,Data analysis,数据分析,Reconcile a grouped total with the raw row count.,核对分组计数之和与总行数。
+19,Storage backend,存储后端改造,Run the same read and write tests with two backends.,在两种后端执行相同的读写测试。
+20,Private storage,隐私存储,Check which fictional fields appear in a public view.,核对公开视图中可见的虚构字段。

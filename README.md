@@ -6,9 +6,9 @@
 
 **北京理工大学 · 数据科学与大数据技术**
 
-Select a term to find course guides, source code and study notes. The archive covers four academic years.
+The eight terms cover four academic years. Each of the 43 courses and topics has study files. Select a term to find the course and its first file.
 
-选择学期，查看四个学年的课程指南、源代码和学习笔记。
+四个学年共八个学期，43 个课程或专题均有学习资料。选择学期后，可进入课程目录或直接打开推荐文件。
 
 ## Course index / 课程索引
 
@@ -19,7 +19,28 @@ Select a term to find course guides, source code and study notes. The archive co
 | Year 3 / 大三 | [2022-2023-1](2022-2023-1/) | [2022-2023-2](2022-2023-2/) |
 | Year 4 / 大四 | [2023-2024-1](2023-2024-1/) | [2023-2024-2](2023-2024-2/) |
 
+## Start with a file / 直接打开资料
+
+| Term / 学期 | Example / 示例 | Format / 格式 |
+| --- | --- | --- |
+| 2020-2021-1 | [Midterm calculations in the original handwriting / 期中手写解答](2020-2021-1/微积分%20I/Reports/midterm-work.pdf) | PDF |
+| 2020-2021-2 | [Four spring assignments with worked solutions / 四次春季作业与解答](2020-2021-2/Calculus-II/spring-problems.pdf) | PDF |
+| 2021-2022-1 | [2021 project brief and a packaging exercise / 2021 年课设要求与打包练习](2021-2022-1/Java/Practice/project-checklist.md) | Guide / 指南 |
+| 2021-2022-2 | [From the ER diagram to a working SQLite database / 从手绘 ER 图到 SQLite 数据库](2021-2022-2/Database-Systems/enrollment.sql) | SQL |
+| 2022-2023-1 | [Three prediction tasks / 三种预测任务](2022-2023-1/Machine-Learning-Labs/three-labs.ipynb) | Jupyter |
+| 2022-2023-2 | [Project results and three network labs / 项目实测结果与三个网络实验](2022-2023-2/Computer-Networks/network-records.pdf) | PDF |
+| 2023-2024-1 | [Summaries, sampling and graph distances / 流摘要、抽样与图距离](2023-2024-1/Big-Data-Applied-Algorithms/streams-and-graphs.ipynb) | Jupyter |
+| 2023-2024-2 | [Editable thesis template with a contents field / 可编辑论文模板，含目录域](2023-2024-2/Graduation-Project/writing-template.docx) | DOCX |
+
+Download an HTML exercise to use it offline. For a notebook, open the IPYNB file in Jupyter and run the cells in order.
+Use the course guide for input files and expected results.
+
+HTML 练习下载后可离线打开。IPYNB 笔记本请用 Jupyter 打开，按顺序执行各单元。输入文件和预期结果见各课程指南。
+
 ## Study guides and exercises / 指南与练习
+
+<details>
+<summary>More course links / 更多课程入口</summary>
 
 - [C compiler messages / C 编译器提示](2020-2021-2/lexue_C_Language/CommonErrorMessage.md)
 - [Java chapter guide / Java 分章指南](2021-2022-1/Java/)
@@ -29,6 +50,8 @@ Select a term to find course guides, source code and study notes. The archive co
 - [Go-Back-N / 回退 N 帧协议](2022-2023-2/Computer-Networks/)
 - [Weighted sampling and graphs / 加权抽样与图](2023-2024-1/Big-Data-Applied-Algorithms/)
 - [Thesis checklist / 毕业论文检查表](2023-2024-2/Graduation-Project/)
+
+</details>
 
 ## Find a course / 按课程查找
 
@@ -125,17 +148,23 @@ Select a term to find course guides, source code and study notes. The archive co
 
 ## Archive scope / 归档范围
 
-A topic can contain a study guide without the original files. The guides identify examples that use fictional data.
-The archive also contains new practice questions based on the material.
-The dates place the materials in this archive. They do not certify course enrollment.
+| Label / 标记 | What the file contains / 文件内容 |
+| --- | --- |
+| Study copy / 公开副本 | Original work or licensed source. A copy can omit personal details, paths and screenshots. / 原作或带许可的源码。副本可能省略身份信息、路径和截图。 |
+| Excerpt / 整理摘录 | Selected passages, measurements or steps from the archived files. / 从存档中提取的文字、数据或步骤。 |
+| Adaptation / 改编 | An exercise or template that uses the original topic, method or example. / 依据原主题、方法或样例改制的练习与模板。 |
+| New material / 新编 | Supplementary examples and questions. / 新增的例子与练习。 |
+| Index / 索引 | A list of lecture topics or resources. Counts can refer to local files. / 讲次或资源清单，数量可指本地存档。 |
 
-部分专题只公开学习指南。使用虚构数据的示例会注明。部分复习题按资料主题补写。学期用于归档，不代表正式选课记录。
+The semester labels describe the archive. They do not certify enrollment.
+Student answers and experimental observations reflect the original work. Check the method and the assumptions before you reuse a result.
 
-Course folders named `_local/` contain local originals. The `TEMP/` folder holds unclassified material.
-Git ignores both folders. A new clone contains only the public files.
-Check the contents and metadata of a file before you share it.
+学期用于归档，不代表正式选课记录。学生作答与实验观察保留原有内容。引用结果前，请核对方法和假设。
 
-原电脑用 `_local/` 保存课程原件，用 `TEMP/` 保存待核资料。Git 忽略这两类目录，新克隆的仓库只包含公开文件。分享文件前，请检查内容和元数据。
+The original computer keeps course files in `_local/` and unclassified files in `TEMP/`.
+Git ignores both directories. A clone contains the public files only.
+
+原电脑在 `_local/` 中保留各课原件，在 `TEMP/` 中保留未定归属的文件。Git 忽略这两类目录，克隆后只能看到公开资料。
 
 ## Previous paths / 原路径
 

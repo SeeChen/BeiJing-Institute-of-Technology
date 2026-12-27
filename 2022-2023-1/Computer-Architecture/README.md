@@ -2,6 +2,18 @@
 
 [Year 3 · Term 1 / 大三上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Trace a load and its dependent addition / 跟踪加载指令与后继加法](pipeline.ipynb) | Jupyter | Adaptation / 改编 |
+
+Use the load and addition from the lecture. The notebook gives its own timing assumptions. It does not measure a specific chip. Open the notebook in Jupyter. Run each cell in order with Python 3.9 or later.
+
+练习沿用课件中的加载与加法指令。时序为教学假设，未测量实际芯片。 用 Jupyter 打开笔记本，使用 Python 3.9 或更高版本按顺序运行。
+
+## Course notes / 课程说明
+
 The processor slides use a load instruction followed by an addition. The example below uses the same register dependency.
 
 ```asm

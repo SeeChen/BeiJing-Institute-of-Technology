@@ -2,6 +2,18 @@
 
 [Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Approximation and error bounds / 近似值与误差界](error-bounds.ipynb) | Jupyter | New material / 新编 |
+
+Estimate √2 and compare two methods. Then test a numerical integral with a known value. The exercises use new examples. Open the notebook in Jupyter. Run each cell in order with Python 3.9 or later.
+
+用两种方法估算 √2，再用已知精确值的积分检查数值误差。题目为新编。 用 Jupyter 打开笔记本，使用 Python 3.9 或更高版本按顺序运行。
+
+## Course notes / 课程说明
+
 The local reference is the third edition of *Numerical Analysis* (数值分析).
 
 ## Bisection / 二分法

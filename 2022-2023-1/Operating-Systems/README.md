@@ -2,6 +2,22 @@
 
 [Year 3 · Term 1 / 大三上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Lab 1 and Lab 4 · build and copy records / 实验一与实验四 · 内核编译和文件复制记录](build-and-copy.pdf) | PDF | Excerpt / 整理摘录 |
+| [Lab 2 · Producers and consumers / 实验二 · 生产者和消费者](Reports/producer-consumer.pdf) | PDF | Study copy / 公开副本 |
+| [Lab 3 · Memory use on Windows / 实验三 · Windows 内存观察](Reports/memory-observations.pdf) | PDF | Study copy / 公开副本 |
+| [Linux directory copy / Linux 目录复制](Listings/linux-copy.md) | Guide / 指南 | Study copy / 公开副本 |
+| [Windows directory copy / Windows 目录复制](Listings/windows-copy.md) | Guide / 指南 | Study copy / 公开副本 |
+| [The original bounded queues / 有界队列原稿](Listings/queue-original.md) | Guide / 指南 | Study copy / 公开副本 |
+| [Memory counters · units and sample calculation / 内存指标 · 单位和计算示例](Listings/measurements.md) | Guide / 指南 | Excerpt / 整理摘录 |
+
+The two original reports omit identifying screenshots. The other two records summarize the experiments. Read the file-copy listings as historical code. They can overwrite destination data. Use the separate study version for Lab 2.
+
+两份原报告已去除可识别个人的截图，其余两次实验以整理稿呈现。文件复制原码可能覆盖目标数据，仅作阅读。实验二运行下方单独的学习版。
+
 ## Lab record / 实验记录
 
 | Lab / 实验 | Work / 内容 | Review question / 复习问题 |

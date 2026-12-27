@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filter a course catalog / 用表单筛选课程目录</title>
+<style>
+:root{color-scheme:light;--ink:#142f49;--teal:#105f5c;--paper:#fff;--line:#b8cbcf}
+*{box-sizing:border-box}body{background:#eef3f4;margin:0;color:var(--ink);font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1030px;margin:2rem auto;padding:30px clamp(16px,4vw,50px);background:var(--paper);border-top:6px solid var(--teal)}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--teal);font-size:.9rem;font-weight:650}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.03em;margin:1.4rem 0 .1rem;line-height:1.16}
+h2{color:var(--teal);font-size:1.15rem;margin:1.5rem 0 .4rem}
+.subtitle{font-weight:650;font-size:1.1rem;color:var(--teal);margin:0 0 1rem}
+p{margin:.25rem 0}p[lang]{color:#39536a;font-size:.95rem}
+fieldset{border:1px solid var(--line);margin:1.3rem 0;padding:.9rem 1.1rem}
+legend,summary{color:var(--teal);font-weight:650}summary{cursor:pointer;min-height:36px}
+input,select,button{font:inherit;accent-color:var(--teal);max-width:100%}
+button{border:1px solid var(--teal);border-radius:5px;cursor:pointer;background:var(--teal);color:white;padding:.43rem .88rem;font-weight:600}
+button.secondary{color:var(--teal);background:white}
+input:not([type=range]),select{background:white;color:var(--ink);padding:.45rem;border:1px solid #79939d;border-radius:4px}
+output{font-variant-numeric:tabular-nums;font-weight:650;color:var(--teal)}
+label{display:block;font-size:.95rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}
+.actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin:.9rem 0}
+details{border-top:1px solid var(--line);padding-top:1rem;margin-top:1.2rem}
+svg{max-width:100%;height:auto;display:block;margin:auto}
+:focus-visible{outline:3px solid #ef9d3c;outline-offset:3px}
+@media (max-width:760px){main{margin:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{main{padding:0;margin:0 auto}body{background:white;font-size:10pt}button{display:none}fieldset{break-inside:avoid}}
+ul{padding:0}li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.72rem .3rem}li span{white-space:nowrap;color:var(--teal);font-weight:600}input,select{width:100%;margin-top:.3rem}
+</style>
+</head><body><main>
+<header><span>Web Development Basics / Web 开发基础</span><span>2021-2022-1</span></header>
+<h1>Filter a course catalog</h1><p class="subtitle" lang="zh-CN">用表单筛选课程目录</p>
+<noscript>Enable JavaScript for this offline exercise. / 此离线练习需要启用 JavaScript。</noscript>
+
+<p>Practice form controls, DOM events and list updates. All six records are examples. The page sends no requests.</p>
+<p lang="zh-CN">练习表单、DOM 事件和列表更新。六条记录均为示例。本页面不发送网络请求。</p>
+<form><fieldset><legend>Filters / 筛选条件</legend>
+<div class="grid">
+<label>Title / 标题<br><input id="query" type="search" autocomplete="off" placeholder="e.g. CSS"></label>
+<label>Level / 级别<br><select id="level"><option value="all">All / 全部</option><option value="1">Basic / 基础</option><option value="2">Advanced / 进阶</option></select></label>
+<label>Order / 排序<br><select id="order"><option value="id">Lesson / 课次</option><option value="time">Duration / 时长</option></select></label></div>
+<div class="actions"><button type="reset" class="secondary">Reset / 重置</button><output id="count" aria-live="polite"></output></div>
+</fieldset></form>
+<ul id="records"></ul><p id="empty" hidden>No matches. Change one filter. / 没有匹配项，请调整筛选条件。</p>
+<h2>Tasks / 练习</h2>
+<p>1. Search for CSS. Select the advanced level. Which record stays in the list?</p>
+<p lang="zh-CN">1. 搜索 CSS，选择进阶级别。列表中剩下哪一条？</p>
+<p>2. Reset the form. Sort by duration. Inspect the function named update in the source. Why does the lesson order survive a reset?</p>
+<p lang="zh-CN">2. 重置表单，按时长排序。查看源码中的 update 函数。为什么重置后仍能按原课次排序？</p>
+<details><summary>Answers and extension / 答案与扩展</summary>
+<p>Lesson 4 matches both filters. The filter method creates a new array, so sorting that array preserves the source list. Add a maximum duration field and test a limit of 20 minutes.</p>
+<p lang="zh-CN">第 4 课符合两项条件。filter 方法生成新数组，排序不影响原始列表。试增设时长上限，测试 20 分钟这个边界。</p></details>
+
+</main><script>
+"use strict";
+
+const data = [
+  [1, 'HTML structure / HTML 结构', 1, 15],
+  [2, 'CSS selectors / CSS 选择器', 1, 20],
+  [3, 'Forms and labels / 表单与标签', 1, 18],
+  [4, 'CSS layout / CSS 布局', 2, 32],
+  [5, 'DOM events / DOM 事件', 2, 25],
+  [6, 'Form validation / 表单验证', 2, 20]
+];
+const form = document.querySelector('form');
+const get = id => document.getElementById(id);
+function update() {
+  const query = get('query').value.trim().toLowerCase();
+  const level = get('level').value;
+  const matches = data.filter(([,title,kind]) =>
+    title.toLowerCase().includes(query) && (level === 'all' || Number(level) === kind));
+  if (get('order').value === 'time') matches.sort((a,b)=>a[3]-b[3] || a[0]-b[0]);
+  get('records').replaceChildren();
+  for (const [index,title,kind,minutes] of matches) {
+    const item = document.createElement('li');
+    const time = document.createElement('span');
+    time.textContent = minutes+' min';
+    item.textContent = index+'. '+title+' · '+(kind===1?'Basic / 基础':'Advanced / 进阶');
+    item.append(time);
+    get('records').append(item);
+  }
+  get('empty').hidden = matches.length !== 0;
+  get('count').textContent = 'Matches / 匹配 '+matches.length+' / '+data.length;
+}
+form.addEventListener('input', update);
+form.addEventListener('reset', () => setTimeout(update, 0));
+form.addEventListener('submit', e=>e.preventDefault());
+update();
+
+</script></body></html>

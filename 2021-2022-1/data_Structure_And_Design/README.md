@@ -2,6 +2,18 @@
 
 [Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Queue operations · count moves and check FIFO order / 队列操作 · 统计移动次数并检查先进先出](queue_cost.py) | Python | Adaptation / 改编 |
+
+Run `python queue_cost.py`. For 64 entries, check for 2,016 list shifts and 64 deque removals. The program counts operations.
+
+运行 `python queue_cost.py`。队长为 64 时，应有 2,016 次列表元素移动和 64 次双端队列出队。程序统计操作次数。
+
+## Course notes / 课程说明
+
 The [four C++ files](Code/) contain separate exercises. Files 001 and 003 contain two versions of the cafeteria problem. Compare their input formats.
 
 ## 中文说明

@@ -2,6 +2,19 @@
 
 [Year 1 · Term 2 / 大一下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [Six calculations across the lecture series / 按讲次编排的六道计算练习](practice.pdf) | PDF | New material / 新编 |
+| [65 lecture topics by date and sequence / 按日期和序号查找 65 个讲次](lecture-index.csv) | CSV | Index / 索引 |
+
+Use the date and part number to find a topic. The six problems use new values.
+
+用日期与讲次查找主题。六道练习均使用新编数据。
+
+## Course notes / 课程说明
+
 The 65 lecture files use dates and sequence numbers. The following dates identify the start of selected topics.
 
 | Date / 日期 | Topic / 主题 | Review question / 复习问题 |

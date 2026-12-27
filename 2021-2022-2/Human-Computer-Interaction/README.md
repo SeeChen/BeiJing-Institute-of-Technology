@@ -2,6 +2,19 @@
 
 [Year 2 · Term 2 / 大二下](../README.md) · [All terms / 全部学期](../../README.md)
 
+## Study files / 学习资料
+
+| File / 文件 | Format / 格式 | Source / 来源 |
+| --- | --- | --- |
+| [A review of a study on immersive authoring / 沉浸式创作工具实验评析](Reports/study-review.pdf) | PDF | Study copy / 公开副本 |
+| [Study design · from a critique to a comparison / 从原文评析到对照实验设计](study-design.pdf) | PDF | Adaptation / 改编 |
+
+Read the original critique in Chinese. Then use the bilingual design sheet to check task order and the unit of analysis.
+
+先读中文评析原稿，再用双语设计练习检查任务顺序与分析单位。
+
+## Course notes / 课程说明
+
 The assignment reviews an immersive tool for collaborative 3D creation. It compares two sources of evidence.
 
 | Trial / 试验 | Question / 问题 |
