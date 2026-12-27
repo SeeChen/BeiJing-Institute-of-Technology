@@ -1,1 +1,11 @@
-# data_Structure_And_Design
+# Data Structures and Algorithm Design / 数据结构与算法设计
+
+[Course index / 课程索引](../../README.md) · 2021-2022-1
+
+The [four C++ files](Code/) contain separate exercises. Files 001 and 003 contain two versions of the cafeteria problem. Compare their input formats.
+
+## 中文说明
+
+[代码目录](Code/)包含四道独立的 C++ 练习。001 和 003 是两道“食堂买饭”题，可对照查看输入格式。
+
+[Course license / 课程许可](LICENSE)
