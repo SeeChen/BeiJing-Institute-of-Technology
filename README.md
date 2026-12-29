@@ -166,13 +166,6 @@ Git ignores both directories. A clone contains the public files only.
 
 原电脑在 `_local/` 中保留各课原件，在 `TEMP/` 中保留未定归属的文件。Git 忽略这两类目录，克隆后只能看到公开资料。
 
-## Previous paths / 原路径
-
-| Old directory / 旧目录 | Current location / 现位置 |
-| --- | --- |
-| [Java](Java/) | [2021–2022 · Java](2021-2022-1/Java/) |
-| [NetworksSecurity](NetworksSecurity/) | [2022–2023 · Network and Information Security](2022-2023-2/NetworksSecurity/) |
-
 ## Use and feedback / 使用与反馈
 
 Read the [repository license](LICENSE) and the notices in each course folder. Check the terms for third-party material before you share it.
