@@ -1,0 +1,6 @@
+min_seconds,max_seconds_exclusive,rows,blank_descriptions
+0,60,831,23
+60,180,564,31
+180,300,195,13
+300,600,154,7
+600,,146,10

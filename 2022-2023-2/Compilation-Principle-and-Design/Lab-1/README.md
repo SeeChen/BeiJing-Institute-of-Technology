@@ -10,6 +10,12 @@
 | Java | [Main.java](Java/src/Main.java) |
 | Python | [main.py](Python/src/main.py) |
 
+## Run the Java example / 运行 Java 示例
+
+Use a JDK 8 terminal in this lab folder. Run `java -jar Java/bin/Main.jar`. The [JAR file](Java/bin/Main.jar) contains all three Java classes. After the 100 runs, press Enter to exit.
+
+在本实验目录中使用 JDK 8 运行 `java -jar Java/bin/Main.jar`。该 JAR 包含全部三个 Java 类。程序完成 100 次测试后，按回车键退出。
+
 ## Compare the results / 比较结果
 
 The report describes 100 runs with 100,000 distinct integers per run. The implementations generate their own input.

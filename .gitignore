@@ -14,3 +14,7 @@ __pycache__/
 *.pyc
 *.class
 .ipynb_checkpoints/
+
+# IntelliJ IDEA copies project files into this build folder.
+# IntelliJ IDEA 在此目录存放构建副本。
+/2022-2023-2/Compilation-Principle-and-Design/Lab-3/MyCGrammer/out/production/

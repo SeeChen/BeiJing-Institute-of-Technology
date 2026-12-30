@@ -1,4 +1,0 @@
-Manifest-Version: 1.0
-Main-Class: 
-Class-Path: antlr-4.8-complete.jar antlr-4.8-complete.jar
-
