@@ -13,6 +13,6 @@
 | [Numerical Analysis · 数值分析](Numerical-Analysis/) | [Approximation and error bounds / 近似值与误差界](Numerical-Analysis/error-bounds.ipynb) |
 | [Probability and Mathematical Statistics · 概率论与数理统计](Probability-and-Statistics/) | [Conditional probability and sample means / 条件概率与样本均值](Probability-and-Statistics/sampling.ipynb) |
 
-Open a course for all its files. Each course guide identifies study copies, excerpts, adaptations or new exercises. The original computer keeps private files in `_local`.
+Select a course to see its files. Open the course guide for the source of each exercise, the tools you need and the expected results.
 
-点击课程名查看全部资料。课程指南区分公开副本、整理摘录、改编材料和新编练习。原电脑的 `_local` 目录保留未公开文件。
+选择课程查看资料。课程指南说明练习来源、所需工具和预期结果。

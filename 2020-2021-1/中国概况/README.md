@@ -8,9 +8,9 @@
 | --- | --- | --- |
 | [15 topic cards with questions and answers / 15 组主题卡片与参考答案](review-cards.csv) | CSV | Adaptation / 改编 |
 
-The CSV follows the 15 topic groups in the archive. Cover the answer columns before you review each question. The file counts refer to the local lecture sets.
+The CSV follows the 15 topic groups in the archive. Cover the answer columns before you review each question. The file counts refer to the original lecture sets.
 
-CSV 沿用本地 15 个主题分组。复习时先遮住答案列。文件数指本地课件数量。
+CSV 沿用原课件的 15 个主题分组。复习时先遮住答案列。文件数指原课件数量。
 
 ## Course notes / 课程说明
 

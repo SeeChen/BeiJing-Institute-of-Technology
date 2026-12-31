@@ -6,13 +6,15 @@ import sys
 import os
 import jieba
 
-main_path = "C:/Users/USER/OneDrive/Desktop/PythonTextAnalysis"
+# Choose a working folder. / 指定练习目录。
+main_path = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+os.makedirs(os.path.join(main_path, "out"), exist_ok=True)
 Role = open(main_path + '/Role.txt', 'r', encoding = 'UTF-8')
 role = list(map(str.strip, Role.readlines()))
 role.sort()
 chapter_path = main_path + '/Chapter'
 jieba.load_userdict(os.path.join(main_path + '/Role.txt'))
-content = open(main_path + '/三体.txt', 'r', encoding = 'UTF-8').read()
+content = open(main_path + '/corpus.txt', 'r', encoding = 'UTF-8').read()
 content = jieba.lcut(content)
 content = [word for word in content if len(word) > 1]
 roleLoc = [[] for i in range(20)]

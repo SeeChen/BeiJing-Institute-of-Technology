@@ -18,3 +18,11 @@ __pycache__/
 # IntelliJ IDEA copies project files into this build folder.
 # IntelliJ IDEA 在此目录存放构建副本。
 /2022-2023-2/Compilation-Principle-and-Design/Lab-3/MyCGrammer/out/production/
+
+# Exercise data and outputs / 练习私有输入及生成结果
+/2021-2022-1/python_Programming_python123/seed_cluster.png
+/2021-2022-1/python_Programming_python123/Code/大作业/002. 文本分析/data/
+/2022-2023-2/Compilation-Principle-and-Design/Lab-3/*.tokens
+/2022-2023-2/Compilation-Principle-and-Design/Lab-1/Haskell/build/
+/2022-2023-2/Compilation-Principle-and-Design/Lab-1/Haskell/src/*.hi
+/2022-2023-2/Compilation-Principle-and-Design/Lab-1/Haskell/src/*.o

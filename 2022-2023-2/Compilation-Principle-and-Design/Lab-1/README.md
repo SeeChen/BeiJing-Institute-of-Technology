@@ -16,6 +16,13 @@ Use a JDK 8 terminal in this lab folder. Run `java -jar Java/bin/Main.jar`. The 
 
 在本实验目录中使用 JDK 8 运行 `java -jar Java/bin/Main.jar`。该 JAR 包含全部三个 Java 类。程序完成 100 次测试后，按回车键退出。
 
+## Build the Haskell source / 编译 Haskell 源码
+
+Use GHC with the `clock` and `random` packages. Run `ghc -O0 -outputdir Haskell/build -o Haskell/build/quicksort Haskell/src/main.hs` after you create the `Haskell/build` folder.
+Read the timing note below before you compare the output.
+
+使用装有 `clock` 和 `random` 包的 GHC。先创建 `Haskell/build` 目录，再运行 `ghc -O0 -outputdir Haskell/build -o Haskell/build/quicksort Haskell/src/main.hs`。比较输出前，请阅读下方的计时说明。
+
 ## Compare the results / 比较结果
 
 The report describes 100 runs with 100,000 distinct integers per run. The implementations generate their own input.

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Joint transforms · 关节变换</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f5ef; color: #172d34; font: 16px/1.5 system-ui, sans-serif }
+main { width: min(1060px, 94%); margin: 3vw auto }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px }
+h1 { font-size: clamp(1.5rem, 4vw, 2.2rem); margin: 0; letter-spacing: -.04em }
+h2 { font-size: 1.1rem; margin: 0 0 .6em }
+p { margin: .35em 0 }
+button { font: inherit; font-weight: 600; background: #193f48; color: white; padding: 9px 14px; border: 0; border-radius: 6px; cursor: pointer }
+button:focus-visible, input:focus-visible { outline: 3px solid #daa24b; outline-offset: 3px }
+.lab { display: grid; grid-template-columns: 3fr 2fr; background: white; border: 1px solid #ccd9d7;
+       border-radius: 12px; margin: 18px 0; overflow: hidden }
+figure { margin: 0; background: #112d37; color: #e4f2f1; display: flex; flex-direction: column; justify-content: center }
+svg { width: 100%; height: auto; display: block }
+figcaption { padding: 12px 20px 18px; font-size: .9rem }
+.controls { padding: clamp(16px, 3vw, 28px); min-width: 0 }
+.control { margin-top: .75em }
+label { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px; font-size: .92rem }
+input[type=range] { width: 100%; margin: 4px 0; accent-color: #16736c; display: block; height: 24px }
+output, kbd, code { font: .9rem/1.4 Consolas, monospace; font-variant-numeric: tabular-nums }
+kbd { border-radius: 4px; background: #e9efed; padding: 1px 6px; color: #294d53 }
+output { font-weight: bold }
+#angles { color: #ffcc85 }
+.legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px }
+.legend span:first-child { color: #ffc073 }
+.legend span:last-child { color: #63e1c6 }
+aside { max-width: 83ch; padding-bottom: 14px }
+@media(max-width: 760px) {
+  .lab { grid-template-columns: 1fr; overflow: visible }
+  header { align-items: start }
+  h1 span { display: block; font-size: .78em; letter-spacing: .02em }
+  h1 span b { display: none }
+  figure { border-radius: 12px 12px 0 0; overflow: hidden }
+  @media(min-height: 740px) { figure { position: sticky; top: 0; z-index: 1 } }
+  button { flex-shrink: 0; font-size: .85rem }
+  svg { max-height: min(34vh, 330px) }
+}
+</style>
+<main>
+  <header><h1>Joint transforms <span lang="zh"><b>/ </b>关节变换</span></h1><button id="reset">Reset / 复位</button></header>
+  <p>Move a shoulder. Then move its elbow. Which angle changes the direction of both links?</p>
+  <p lang="zh">先转动肩关节，再转动同侧肘关节。哪个角度会同时改变两段连杆的方向？</p>
+  <div class="lab">
+    <figure>
+      <svg viewBox="0 0 600 444" role="img" aria-label="Two articulated arms on a rotating frame / 旋转支架上的两组关节">
+        <defs>
+          <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+            <path d="M30 0H0V30" fill="none" stroke="#24444e" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="600" height="444" fill="url(#grid)"/>
+        <path d="M300 0V444 M0 222H600" stroke="#44616a" stroke-dasharray="4 9"/>
+        <g id="model" stroke-linecap="round"></g>
+      </svg>
+      <figcaption>
+        <div class="legend"><span>1 · Arm / 手臂</span><span>2 · Arm / 手臂</span></div>
+        <p>Forearm 1 in the body frame / 前臂 1 相对躯干的角度</p>
+        <output id="angles"></output>
+      </figcaption>
+    </figure>
+    <section class="controls">
+      <h2>Angles in degrees / 角度（度）</h2>
+      <p>Keys decrease or increase each angle. Use Shift for capitals.</p>
+      <p lang="zh">每对按键分别减小和增大角度。大写键请按住 Shift。</p>
+      <div id="controls"></div>
+    </section>
+  </div>
+  <aside>
+    <h2>Try a right angle / 试着组成直角</h2>
+    <p>Set shoulder 1 to 30° and elbow 1 to 60°. The forearm points forward at 90° in the body frame.
+    Rotate the body. The projection changes. The two link lengths stay at 1.4 and 1.0 units.</p>
+    <p lang="zh">将肩关节 1 设为 30°，肘关节 1 设为 60°。前臂相对躯干向前转了 90°。旋转躯干后，投影会变，连杆长度仍为 1.4 和 1.0 个单位。</p>
+  </aside>
+</main>
+<script>
+"use strict";
+const definitions = [
+  ["Shoulder 1 / 肩 1", "w", "s", -90, 90, 30],
+  ["Elbow 1 / 肘 1", "W", "S", -120, 120, 40],
+  ["Shoulder 2 / 肩 2", "q", "a", -90, 90, -15],
+  ["Elbow 2 / 肘 2", "Q", "A", -120, 120, 30],
+  ["Body rotation / 躯干旋转", "g", "d", -90, 90, -30],
+  ["Body tilt / 躯干倾斜", "f", "r", -45, 45, 10]
+];
+const model = document.getElementById("model");
+const rad = deg => deg * Math.PI / 180;
+const {sin, cos} = Math;
+const keys = new Map();
+const sliders = definitions.map(([title, minus, plus, min, max, initial], i) => {
+  const row = document.createElement("div");
+  row.className = "control";
+  row.innerHTML = '<label for="angle' + i + '"><span>' + title + '</span><kbd>' + minus
+    + ' / ' + plus + '</kbd><output id="value' + i + '"></output></label>';
+  const input = document.createElement("input");
+  Object.assign(input, {type:"range", min, max, value:initial, step:5, id:"angle"+i});
+  input.addEventListener("input", draw);
+  row.append(input);
+  document.getElementById("controls").append(row);
+  keys.set(minus, [input, -5]);
+  keys.set(plus, [input, 5]);
+  return input;
+});
+
+function draw() {
+  const values = sliders.map((input, i) => {
+    document.getElementById("value"+i).value = input.value + "°";
+    return Number(input.value);
+  });
+  const yaw = rad(values[4]), tilt = rad(values[5]);
+  // Tilt the frame, then rotate it. / 先倾斜支架，再旋转支架。
+  function transform([x, y, z]) {
+    const ty = y*cos(tilt) - z*sin(tilt), tz = y*sin(tilt) + z*cos(tilt);
+    return [x*cos(yaw) + tz*sin(yaw), ty, tz*cos(yaw) - x*sin(yaw)];
+  }
+  function project([x, y, z]) {
+    return [300 + x*70, 222 - (y*cos(.18) - z*sin(.18))*70];
+  }
+  function end([x,y,z], length, a) {
+    return [x, y - length*cos(a), z + length*sin(a)];
+  }
+  const parts = [];
+  function line(a, b, width, color) {
+    const p = transform(a), q = transform(b);
+    const [x1,y1] = project(p), [x2,y2] = project(q);
+    parts.push([(p[2]+q[2])/2, '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+
+      '" stroke="'+color+'" stroke-width="'+width+'"/>']);
+  }
+  function joint(a, color, radius) {
+    const p = transform(a), [x,y] = project(p);
+    parts.push([p[2]+4, '<circle cx="'+x+'" cy="'+y+'" r="'+radius+
+      '" fill="#112d37" stroke="'+color+'" stroke-width="5"/>']);
+  }
+  line([0,-1.3,0],[0,1,0],48,"#63838c");
+  line([-1.22,1,0],[1.22,1,0],32,"#afc6c9");
+  joint([0,1,0],"#e4f2f1",9);
+  for (const i of [0, 2]) {
+    const color = i === 0 ? "#ffc073" : "#63e1c6";
+    const shoulder = [i === 0 ? -1.22 : 1.22,1,0];
+    const elbow = end(shoulder,1.4,rad(values[i]));
+    const wrist = end(elbow,1,rad(values[i] + values[i+1]));
+    line(shoulder,elbow,20,color);
+    line(elbow,wrist,13,color);
+    joint(shoulder,color,14);
+    joint(elbow,color,11);
+    joint(wrist,color,7);
+  }
+  model.innerHTML = parts.sort((a,b) => a[0]-b[0]).map(p => p[1]).join("");
+  document.getElementById("angles").value = values[0]+"° + ("+values[1]+"°) = "+(values[0]+values[1])+"°";
+}
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || !keys.has(e.key)) return;
+  e.preventDefault();
+  const [input, delta] = keys.get(e.key);
+  input.value = Number(input.value) + delta;
+  draw();
+});
+document.getElementById("reset").onclick = () => {
+  sliders.forEach((input,i) => { input.value = definitions[i][5]; });
+  draw();
+};
+draw();
+</script>
+</html>

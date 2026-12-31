@@ -15,7 +15,7 @@ Use the date and part number to find a topic. The six problems use new values.
 
 ## Course notes / 课程说明
 
-The 65 lecture files use dates and sequence numbers. The following dates identify the start of selected topics.
+The index lists 65 lectures by date and sequence number. The following dates identify the start of selected topics.
 
 | Date / 日期 | Topic / 主题 | Review question / 复习问题 |
 | --- | --- | --- |
@@ -28,4 +28,4 @@ The 65 lecture files use dates and sequence numbers. The following dates identif
 
 ## 中文说明
 
-本地有 65 份按日期和序号命名的讲义。上表列出部分主题对应的日期和复习问题。
+索引按日期和序号列出 65 个讲次。上表列出部分主题对应的日期和复习问题。

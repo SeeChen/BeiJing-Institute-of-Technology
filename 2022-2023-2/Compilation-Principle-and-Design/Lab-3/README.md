@@ -38,3 +38,20 @@ java -cp "$classes;$antlr" org.antlr.v4.gui.TestRig MyCGrammer.MyCGrammer tokens
 Check for 188 tokens, including the end-of-file marker. The first two tokens are `int` and `add`.
 
 输出应含 188 个词法单元，其中包括文件结束标记。前两个词法单元依次为 `int` 和 `add`。
+
+## Write a token file / 生成词法单元文件
+
+Use a JDK 8 terminal in this lab folder. The [driver](src/bit/minisys/minicc/MyMiniCompiler.java) reads `1.c` by default.
+To use a different input or a new output name, supply both paths after the class name.
+
+请在本实验目录使用 JDK 8。[入口程序](src/bit/minisys/minicc/MyMiniCompiler.java)默认读取 `1.c`。需要改变输入或输出文件名时，请在类名后依次加上两个路径。
+
+```sh
+javac -proc:none -encoding UTF-8 -cp MyCGrammer/lib/antlr-4.8-complete.jar -d MyCGrammer/out/production/driver -sourcepath "MyCGrammer;src" src/bit/minisys/minicc/MyMiniCompiler.java
+java -cp "MyCGrammer/out/production/driver;MyCGrammer/lib/antlr-4.8-complete.jar" bit.minisys.minicc.MyMiniCompiler 1.c 1.c.tokens
+```
+
+The commands use the Windows path separator `;`. On Linux or macOS, use `:` in the class path and source path.
+Read the first two tokens in `1.c.tokens`. They contain `int` and `add`. The program stops if the output file exists.
+
+命令使用 Windows 的路径分隔符 `;`。在 Linux 或 macOS 上请将类路径和源路径中的分隔符换为 `:`。打开 `1.c.tokens`，前两个词法单元包含 `int` 和 `add`。输出文件已存在时，程序会停止。

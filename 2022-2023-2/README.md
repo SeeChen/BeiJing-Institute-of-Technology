@@ -10,6 +10,6 @@
 | [Big Data Processing Technology · 大数据处理技术](Big-Data-Processing/) | [Build a distributed index on paper and in code / 从分区到倒排索引](Big-Data-Processing/partitioned-index.ipynb) |
 | [Big Data Project Module · 大数据特色课程模块](Big-Data-Projects/) | [Twenty original project topics with new acceptance checks / 20 个原课设题目与新编验收检查](Big-Data-Projects/project-briefs.csv) |
 
-Open a course for all its files. Each course guide identifies study copies, excerpts, adaptations or new exercises. The original computer keeps private files in `_local`.
+Select a course to see its files. Open the course guide for the source of each exercise, the tools you need and the expected results.
 
-点击课程名查看全部资料。课程指南区分公开副本、整理摘录、改编材料和新编练习。原电脑的 `_local` 目录保留未公开文件。
+选择课程查看资料。课程指南说明练习来源、所需工具和预期结果。

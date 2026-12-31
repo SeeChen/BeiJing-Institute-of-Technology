@@ -6,9 +6,11 @@ import sys
 import os
 import jieba
 
-main_path = "C:/Users/USER/OneDrive/Desktop/PythonTextAnalysis"
+# Choose a working folder. / 指定练习目录。
+main_path = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+os.makedirs(os.path.join(main_path, "Chapter"), exist_ok=True)
 Role = main_path + '/Role.txt'
-Novel = main_path + '/三体.txt'
+Novel = main_path + '/corpus.txt'
 role = open(Role, 'r', encoding = 'UTF-8').readlines()
 for i in range(1,213):
     globals()['content%s' % i] = ''

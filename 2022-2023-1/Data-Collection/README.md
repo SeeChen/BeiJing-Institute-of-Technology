@@ -10,6 +10,8 @@
 | [Three fictional search results / 三条虚构搜索结果](sample.json) | JSON | New material / 新编 |
 | [Expected export with commas and quotation marks / 期望输出，含逗号和引号](expected.csv) | CSV | New material / 新编 |
 | [Duration and missing descriptions in the October export / 十月实验的时长与描述缺失统计](duration-summary.csv) | CSV | Excerpt / 整理摘录 |
+| [Check paper and product records offline / 离线核对论文和商品记录](check_records.py) | Python | Adaptation / 改编 |
+| [Field counts from two additional examples / 两组补充样例的字段统计](source-checks.csv) | CSV | Excerpt / 整理摘录 |
 
 Keep sample.json next to the script. Run `python extract.py` and compare the output with expected.csv. The program reads fictional data offline and exports ten fields.
 
@@ -31,6 +33,20 @@ The table contains counts and time limits only. The three fictional examples in 
 
 汇总表只含数量和时长区间。`sample.json` 中的三条虚构记录用于另一项练习。
 
+## Select a key for a record / 选择记录的标识字段
+
+Run `python check_records.py`. The program uses fictional rows to show how to count fields. It then reads counts from two separate exports. Their original course assignment is unknown.
+
+- **Papers** · Five records have fields for authors, a year and an abstract. A field label alone cannot tell you if the value is complete. Test a blank abstract with spaces.
+- **Products** · The 1,257 rows have 1,257 distinct links and 1,214 distinct names. If you keep one row per name, you lose 43 rows. Check whether those records describe different products.
+- **Zero values** · In 1,146 rows, both the rating and the comment count are zero. Check the meaning of zero before you compute an average.
+
+运行 `python check_records.py`。程序先用虚构样例演示字段计数，再读取两组独立导出结果的统计值。原样例所属课程待核实。
+
+- **论文** · 五条记录都含作者、年份和摘要字段。仅凭字段名无法判断内容是否完整。用只含空格的摘要做测试。
+- **商品** · 1,257 行有 1,257 个不同链接和 1,214 个不同名称。每个名称只保留一行会少 43 行。请检查同名行是否对应不同商品。
+- **零值** · 1,146 行的评分与评论数同时为零。计算平均分前先确认零的含义。
+
 ## Course notes / 课程说明
 
 The October exercise converts video search results into CSV rows. The public example shows the field structure with fictional values.
@@ -42,7 +58,7 @@ The October exercise converts video search results into CSV rows. The public exa
 | Publication date / 发布日期 | 2022-10-01 | Use one date format. / 统一日期格式。 |
 | Duration / 时长 | 75 s | Record the unit. / 标明单位。 |
 
-The private export also contains links. This guide omits the original records, request headers and account information.
+The original export also contained links. This guide omits the original records, request headers and account information.
 
 ## 中文说明
 

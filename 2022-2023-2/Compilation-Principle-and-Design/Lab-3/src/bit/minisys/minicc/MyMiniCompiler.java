@@ -3,27 +3,26 @@ package bit.minisys.minicc;
 import MyCGrammer.MyCGrammerLexer;
 import MyCGrammer.MyCGrammerParser;
 import bit.minisys.minicc.scanner.MyScanner;
-import org.antlr.v4.runtime.ANTLRInputStream;
+import org.antlr.v4.runtime.CharStreams;
 import org.antlr.v4.runtime.CommonTokenStream;
-import org.antlr.v4.runtime.tree.ParseTree;
 
-import java.io.FileInputStream;
 import java.io.IOException;
-import java.io.InputStream;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+
 public class MyMiniCompiler {
-    public static void main(String[] args)throws IOException {
-        String inputFile = "E:\\Github\\SeeChen\\Compilation-Principle-and-Design\\Lab-3\\1.c";
-        InputStream is = System.in;
-        is = new FileInputStream(inputFile);
-        ANTLRInputStream input = new ANTLRInputStream(is);
-        MyCGrammerLexer lexer = new MyCGrammerLexer(input);
+    public static void main(String[] args) throws IOException {
+        // Run in Lab-3 or supply an input file. / 在实验三目录运行，或指定输入文件。
+        Path input = Paths.get(args.length > 0 ? args[0] : "1.c");
+        Path output = Paths.get(args.length > 1 ? args[1] : input.getFileName() + ".tokens");
+        if (Files.exists(output)) {
+            throw new IOException("Choose a new output file / 请另选输出文件: " + output);
+        }
+        MyCGrammerLexer lexer = new MyCGrammerLexer(CharStreams.fromPath(input));
         CommonTokenStream tokens = new CommonTokenStream(lexer);
         MyCGrammerParser parser = new MyCGrammerParser(tokens);
-        ParseTree tree = parser.compilationUnit();
-
-        String fName = inputFile.trim();
-        String temp[] = fName.split("\\\\");
-        String tokenFileName =temp[temp.length - 1] + ".tokens";
-        MyScanner myScanner = new MyScanner(tokenFileName,tokens);
+        parser.compilationUnit();
+        new MyScanner(output.toString(), tokens);
     }
 }

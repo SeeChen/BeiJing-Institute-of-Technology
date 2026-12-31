@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [Twenty original project topics with new acceptance checks / 20 个原课设题目与新编验收检查](project-briefs.csv) | CSV | Adaptation / 改编 |
 | [Project 12 · library loans and returns / 课题 12 · 图书借还与冲突测试](loans.py) | Python | Adaptation / 改编 |
+| [Evaluate a change to a library service / 评估图书服务方案的影响](impact-review.md) | Guide / 指南 | New material / 新编 |
 
 The CSV lists the twenty archived project topics and new test ideas. Run `python loans.py` for an in-memory version of topic 12. It checks eight loan and return operations.
 
@@ -15,7 +16,7 @@ The CSV lists the twenty archived project topics and new test ideas. Run `python
 
 ## Course notes / 课程说明
 
-The local project collection contains 20 briefs, RChain material and a separate book management application example.
+The original collection included 20 briefs, RChain material and a separate book management application example.
 
 ## Choose a project / 选题
 
@@ -27,4 +28,4 @@ The local project collection contains 20 briefs, RChain material and a separate 
 
 Describe the participants, the permitted actions and the expected result of each action. Use fictional records in a demonstration.
 
-本地资料包含 20 份课设任务书、RChain 资料和单独的图书管理应用示例。选题时列出参与者、各自可执行的操作及预期结果。演示时请使用虚构记录。
+原资料包含 20 份课设任务书、RChain 资料和单独的图书管理应用示例。选题时列出参与者、各自可执行的操作及预期结果。演示时请使用虚构记录。

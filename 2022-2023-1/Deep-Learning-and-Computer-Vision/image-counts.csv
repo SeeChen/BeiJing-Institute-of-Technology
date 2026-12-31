@@ -1,0 +1,7 @@
+group,partition,files,distinct_contents,shared_with_train
+A,train,995,989,
+A,test,266,266,3
+B,train,1019,1017,
+B,test,248,248,3
+resized_A,unsplit,8431,8431,
+resized_B,unsplit,11569,11567,

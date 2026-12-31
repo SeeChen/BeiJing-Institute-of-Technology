@@ -7,13 +7,15 @@ import os
 import sys
 import random
 
-main_path = "C:/Users/USER/OneDrive/Desktop/PythonTextAnalysis"
+# Choose a working folder. / 指定练习目录。
+main_path = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+os.makedirs(os.path.join(main_path, "out"), exist_ok=True)
 Role = open(main_path + '/Role.txt', 'r', encoding = 'UTF-8')
 role = list(map(str.strip, Role.readlines()))
 role.sort()
 chapter_path = main_path + '/Chapter'
 jieba.load_userdict(os.path.join(main_path + '/Role.txt'))
-content = open(main_path + '/三体.txt', 'r', encoding = 'UTF-8').read()
+content = open(main_path + '/corpus.txt', 'r', encoding = 'UTF-8').read()
 contentWord = jieba.lcut(content)
 contentWord = [word for word in contentWord if len(word) > 1]
 contentWord_ = jieba.tokenize(content)
@@ -42,28 +44,22 @@ for x in range(0, 20):
                     Location[x][i].append(roleLoc_Word[x].index(k))
 def find_co_occurrence(p1, p2, k):
     p1_  = roleLoc_Content[role.index(p1)][Location[role.index(p1)][role.index(p2)][k]]
-    start = p1_ - 500
-    end = p1_ + 500
-    startTxt = content[start:start + 1]
-    endTxt = content[end:end+ 1]
-    punc = ['。', '！', '”']
-    while startTxt not in punc:
-        start = start - 1
-        startTxt = content[start]
-    while endTxt not in punc:
-        end = end + 1
-        endTxt = content[end]
-    text = content[(start + 1):(end + 1)]
+    # Stop at a sentence boundary or the end of the text. / 以句末或文本边界为限。
+    start, end = max(0, p1_ - 500), min(len(content), p1_ + 500)
+    while start > 0 and content[start - 1] not in "。！”":
+        start -= 1
+    while end < len(content) and content[end - 1] not in "。！”":
+        end += 1
+    text = content[start:end]
     text = text.replace(p1, ' { ' + p1 + ' } ')
     text = text.replace(p2, ' 【 ' + p2 + ' 】 ')
     return text
+pairs = [(x, y) for x in range(20) for y in range(20)
+         if x != y and len(Location[x][y]) >= 3]
+if not pairs:
+    sys.exit("No pair occurs three times / 无共同出现三次的组合")
+center, co = random.choice(pairs)
 open(main_path + '/out/文本.txt', 'w', encoding = 'UTF-8-sig').write('')
-while True:
-    center, co = random.sample(range(0, 19), 2)
-    if len(Location[center][co]) < 3:
-        continue
-    else:
-        break
 k = list(random.sample(range(0, len(Location[center][co])), 3))
 k.sort()
 for i in range(3):

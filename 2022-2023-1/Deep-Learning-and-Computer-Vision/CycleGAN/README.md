@@ -4,7 +4,7 @@ This folder preserves the ten Python modules in the archived example. The [MIT l
 The code uses a TensorFlow 1.x graph and session interface. It includes references to tensorflow.compat.v1 and tf.contrib.
 Check the original dependencies before you try to run this version.
 
-本目录保留本地示例中的十个 Python 模块。[MIT 许可](LICENSE)保留了 Van Huy 在 2017 年的版权声明。
+本目录保留原示例中的十个 Python 模块。[MIT 许可](LICENSE)保留了 Van Huy 在 2017 年的版权声明。
 代码采用 TensorFlow 1.x 的计算图与会话接口，同时使用 tensorflow.compat.v1 和 tf.contrib。运行前请核对版本依赖。
 
 | Step / 步骤 | Files / 文件 | Question / 问题 |

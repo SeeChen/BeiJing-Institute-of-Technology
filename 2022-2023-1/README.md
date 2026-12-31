@@ -19,6 +19,6 @@ Some entries use the subject and date of the files. These labels describe the ar
 
 部分条目按文件主题和日期归档。名称用于整理资料，正式课名以教学记录为准。
 
-Open a course for all its files. Each course guide identifies study copies, excerpts, adaptations or new exercises. The original computer keeps private files in `_local`.
+Select a course to see its files. Open the course guide for the source of each exercise, the tools you need and the expected results.
 
-点击课程名查看全部资料。课程指南区分公开副本、整理摘录、改编材料和新编练习。原电脑的 `_local` 目录保留未公开文件。
+选择课程查看资料。课程指南说明练习来源、所需工具和预期结果。

@@ -1,0 +1,12 @@
+collection,measure,count
+papers,records,5
+papers,abstract_fields,5
+papers,author_fields,5
+papers,year_fields,5
+products,records,1257
+products,distinct_links,1257
+products,distinct_names,1214
+products,zero_rating,1146
+products,zero_comment_count,1146
+products,zero_rating_and_comments,1146
+products,zero_sales,1131

@@ -12,7 +12,7 @@
 
 The lesson map counts 440 files across the original lecture examples. It is separate from the 36 chapters under src. The project checklist gives build and packaging commands for the new Java example.
 
-课程对照表按讲次统计本地的 440 个示例源码文件。这组资料与 src 下的 36 章分别编排。课设清单含新示例的编译和打包命令。
+课程对照表按讲次统计原课件的 440 个示例源码文件。这组资料与 src 下的 36 章分别编排。课设清单含新示例的编译和打包命令。
 
 ## Course notes / 课程说明
 

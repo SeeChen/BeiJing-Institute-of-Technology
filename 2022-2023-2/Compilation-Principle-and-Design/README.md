@@ -24,6 +24,25 @@ The four reports preserve the lab sequence. Lab 8 replaces two terminal captures
 | 6 | [Semantic analysis / 语义分析](Lab-6/) | Diagnostics / 诊断信息 |
 | 8 | [Target code / 目标代码](Lab-8/) | x86 assembly / x86 汇编 |
 
+## Check two symbol tables with a JDK / 只用 JDK 检查两套符号表
+
+Run the following commands in this course folder with JDK 8 or later. The [check](Checks/ScopeCheck.java) uses the original symbol tables. It needs no course JAR files.
+
+```sh
+javac -proc:none -encoding UTF-8 -d Checks Lab-6/src/bit/minisys/minicc/semantic/SymbolTable.java Lab-8/src/mySemantic/Symbol.java Lab-8/src/mySemantic/SymbolTable.java Checks/ScopeCheck.java
+java -cp Checks mySemantic.ScopeCheck
+```
+
+- **Lab 6** · Declare `x` as `int` in the outer scope. Declare it as `float` in the inner scope. Confirm that the outer type stays the same.
+- **Lab 8** · Replace the last symbol. Remove it and check the previous symbol.
+- Check the last two lines for `Lab 6 OK` and `Lab 8 OK`. The full compiler build below needs additional libraries.
+
+在本课程目录使用 JDK 8 或更高版本运行上述命令。[检查程序](Checks/ScopeCheck.java)直接调用两套原符号表，无需课程 JAR 文件。
+
+- **实验 6** · 在外层声明 `int` 型的 `x`，在内层声明同名的 `float` 变量。检查外层类型是否保持不变。
+- **实验 8** · 替换符号表的最后一项，弹出该项并检查上一项。
+- 确认最后两行显示 `Lab 6 OK` 和 `Lab 8 OK`。下方的完整编译流程还需要额外依赖。
+
 ## Build the Java modules / 编译 Java 模块
 
 Labs 6 and 8 contain extensions to the BIT-MiniCC course framework. They do not include the full compiler distribution.

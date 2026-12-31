@@ -22,10 +22,10 @@ The [book folder](书籍/) contains *Linear Algebra with Applications* (9th edit
 2. Substitute the values into both equations.
 3. Compare your result with `x = 2, y = 3`.
 
-The local course files contain seven PDF assignments and four images. The files span September 2020 to January 2021.
+The original set included seven PDF assignments and four images from September 2020 to January 2021.
 
 ## 中文说明
 
-[教材目录](书籍/)收录《Linear Algebra with Applications》第九版和[中文教材](书籍/线性代数.pdf)。本地保留了七份 PDF 和四张作业图片，日期为 2020 年 9 月至 2021 年 1 月。
+[教材目录](书籍/)收录《Linear Algebra with Applications》第九版和[中文教材](书籍/线性代数.pdf)。原作业集含七份 PDF 和四张作业图片，日期为 2020 年 9 月至 2021 年 1 月。
 
 用消元法解方程组 `x + y = 5`、`2x − y = 1`。将解代回两个方程，核对结果是否为 `x = 2, y = 3`。

@@ -11,6 +11,6 @@
 | [Computer Fundamentals · 计算机基础](Computer-Fundamentals/) | [Build an eight-bit number / 组合一个八位二进制数](Computer-Fundamentals/encoding.html) |
 | [Overview of China · 中国概况](中国概况/) | [15 topic cards with questions and answers / 15 组主题卡片与参考答案](中国概况/review-cards.csv) |
 
-Open a course for all its files. Each course guide identifies study copies, excerpts, adaptations or new exercises. The original computer keeps private files in `_local`.
+Select a course to see its files. Open the course guide for the source of each exercise, the tools you need and the expected results.
 
-点击课程名查看全部资料。课程指南区分公开副本、整理摘录、改编材料和新编练习。原电脑的 `_local` 目录保留未公开文件。
+选择课程查看资料。课程指南说明练习来源、所需工具和预期结果。
