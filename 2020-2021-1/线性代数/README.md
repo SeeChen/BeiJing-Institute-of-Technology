@@ -7,10 +7,16 @@
 | File / 文件 | Format / 格式 | Source / 来源 |
 | --- | --- | --- |
 | [Check a matrix inverse with exact arithmetic / 用精确分数核对逆矩阵](inverse.ipynb) | Jupyter | Adaptation / 改编 |
+| [Systems, orthogonal bases and eigenvectors / 方程组、正交基与特征向量](matrices.md) | Guide / 指南 | Adaptation / 改编 |
+| [Verify the three worked exercises / 精确验算三组例题](check_matrices.py) | Python | New material / 新编 |
 
 The notebook uses a matrix from the 22 October 2020 assignment. Check both products after elimination. Open the notebook in Jupyter. Run each cell in order with Python 3.9 or later.
 
 笔记本采用 2020 年 10 月 22 日作业中的矩阵。消元后按两个顺序验算乘积。 用 Jupyter 打开笔记本，使用 Python 3.9 或更高版本按顺序运行。
+
+Run `python check_matrices.py` in this folder. The script uses fractions to check the results. You can run it without Jupyter.
+
+在本目录运行 `python check_matrices.py`。程序使用分数核对结果，无需安装 Jupyter。
 
 ## Course notes / 课程说明
 
