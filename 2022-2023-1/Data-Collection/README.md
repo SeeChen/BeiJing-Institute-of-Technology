@@ -1,6 +1,6 @@
 # Data Collection / 数据采集
 
-[Year 3 · Term 1 / 大三上](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 3 · Term 1 / 大三上](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 ## Study files / 学习资料
 

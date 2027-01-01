@@ -1,6 +1,6 @@
 # Network and Information Security / 网络与信息安全
 
-[Year 3 · Term 2 / 大三下](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 3 · Term 2 / 大三下](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 ## Study files / 学习资料
 

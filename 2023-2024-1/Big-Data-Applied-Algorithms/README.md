@@ -1,6 +1,6 @@
 # Big Data Applied Algorithms / 大数据应用算法
 
-[Year 4 · Term 1 / 大四上](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 4 · Term 1 / 大四上](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 ## Study files / 学习资料
 

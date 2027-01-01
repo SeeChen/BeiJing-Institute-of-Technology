@@ -1,29 +1,152 @@
-<img src="https://bit.edu.cn/images/gb20190805/logo_01.png" width="80" alt="BIT / 北京理工大学">
+<a name="bit-big-data-learning"></a>
 
-# BIT BIG DATA LEARNING
+# Data Science and Big Data Technology at BIT
 
-**Beijing Institute of Technology · Data Science and Big Data Technology**
+**English** · [简体中文](README.zh-CN.md)
 
-**北京理工大学 · 数据科学与大数据技术**
+This personal collection covers **43 courses and topics** across eight terms at Beijing Institute of Technology (BIT) from 2020 to 2024.
+It includes handwritten solutions, source code, lab reports and Jupyter notebooks.
 
-The eight terms cover four academic years. Each of the 43 courses and topics has study files. Select a term to find the course and its first file.
+Select a term to see the course guides. Select an example to open a file directly.
+See [Copyright and license](#copyright-and-license) before you reuse material.
 
-四个学年共八个学期，43 个课程或专题均有学习资料。选择学期后，可进入课程目录或直接打开推荐文件。
+<a name="course-index--课程索引"></a>
+<a name="start-with-a-file--直接打开资料"></a>
 
-## Course index / 课程索引
+## Browse by term
 
-| Year / 学年 | First term / 第一学期 | Second term / 第二学期 |
-| --- | --- | --- |
-| Year 1 / 大一 | [2020-2021-1](2020-2021-1/) | [2020-2021-2](2020-2021-2/) |
-| Year 2 / 大二 | [2021-2022-1](2021-2022-1/) | [2021-2022-2](2021-2022-2/) |
-| Year 3 / 大三 | [2022-2023-1](2022-2023-1/) | [2022-2023-2](2022-2023-2/) |
-| Year 4 / 大四 | [2023-2024-1](2023-2024-1/) | [2023-2024-2](2023-2024-2/) |
+| Year | Term | Example | Format |
+| --- | --- | --- | --- |
+| Year 1 | [2020-2021-1](2020-2021-1/) | [Handwritten calculus solutions](2020-2021-1/微积分%20I/Reports/midterm-work.pdf) | PDF |
+| Year 1 | [2020-2021-2](2020-2021-2/) | [Four calculus assignments with solutions](2020-2021-2/Calculus-II/spring-problems.pdf) | PDF |
+| Year 2 | [2021-2022-1](2021-2022-1/) | [Package a Java project as a JAR file](2021-2022-1/Java/Practice/project-checklist.md) | Markdown |
+| Year 2 | [2021-2022-2](2021-2022-2/) | [Create a course enrollment database](2021-2022-2/Database-Systems/enrollment.sql) | SQL |
+| Year 3 | [2022-2023-1](2022-2023-1/) | [Try three prediction tasks](2022-2023-1/Machine-Learning-Labs/three-labs.ipynb) | Jupyter |
+| Year 3 | [2022-2023-2](2022-2023-2/) | [Read the results of three network labs](2022-2023-2/Computer-Networks/network-records.pdf) | PDF |
+| Year 4 | [2023-2024-1](2023-2024-1/) | [Explore sampling and graph distances](2023-2024-1/Big-Data-Applied-Algorithms/streams-and-graphs.ipynb) | Jupyter |
+| Year 4 | [2023-2024-2](2023-2024-2/) | [Edit the thesis template and its table of contents](2023-2024-2/Graduation-Project/writing-template.docx) | DOCX |
 
-## Clone and check the study files / 克隆并检查学习资料
+<a name="find-a-course--按课程查找"></a>
+<a name="study-guides-and-exercises--指南与练习"></a>
 
-Use Git to get all eight terms. To check your copy, run the last command with Python 3.9 or later. It uses the standard library.
+## Find a course
 
-使用 Git 获取全部八个学期的资料。如需检查副本，请用 Python 3.9 或更高版本运行最后一条命令。检查程序只用标准库。
+Expand a term. The first column links to the course folder. The second links to an exercise, a report or a study file.
+The term and course guides use both English and Chinese.
+
+<details>
+<summary>Year 1 · Term 1 · 2020–2021 · 6 topics</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [C Programming](2020-2021-1/C%20语言程序设计/) | [Review a C exam paper](2020-2021-1/C%20语言程序设计/考试/考卷.doc) |
+| [Calculus I](2020-2021-1/微积分%20I/) | [Work through the limit problems](2020-2021-1/微积分%20I/limits.md) |
+| [Linear Algebra](2020-2021-1/线性代数/) | [Check a matrix inverse with fractions](2020-2021-1/线性代数/inverse.ipynb) |
+| [Engineering Drawing C](2020-2021-1/Engineering-Drawing-C/) | [Draw the projections and check your answers](2020-2021-1/Engineering-Drawing-C/views.pdf) |
+| [Computer Fundamentals](2020-2021-1/Computer-Fundamentals/) | [Build an eight-bit number](2020-2021-1/Computer-Fundamentals/encoding.html) |
+| [Overview of China](2020-2021-1/中国概况/) | [Review 15 questions and answers](2020-2021-1/中国概况/review-cards.csv) |
+
+</details>
+
+<details>
+<summary>Year 1 · Term 2 · 2020–2021 · 6 topics</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [C Programming on Lexue](2020-2021-2/lexue_C_Language/) | [Look up a compiler message](2020-2021-2/lexue_C_Language/CommonErrorMessage.md) |
+| [MOOC C Programming](2020-2021-2/MOOC_C_Language/) | [Find the ASCII code of a character](2020-2021-2/MOOC_C_Language/Class_I/Week%203/3.c) |
+| [Calculus II](2020-2021-2/Calculus-II/) | [Check four sets of worked problems](2020-2021-2/Calculus-II/spring-problems.pdf) |
+| [Circuit Analysis](2020-2021-2/Circuit-Analysis/) | [Calculate the impedance of an RLC circuit](2020-2021-2/Circuit-Analysis/phasors.ipynb) |
+| [University Physics](2020-2021-2/University-Physics/) | [Solve six physics problems](2020-2021-2/University-Physics/practice.pdf) |
+| [Crowds and Networks](2020-2021-2/人群与网络/) | [Compare two paths through a graph](2020-2021-2/人群与网络/README.md) |
+
+</details>
+
+<details>
+<summary>Year 2 · Term 1 · 2021–2022 · 8 topics</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [Java Programming](2021-2022-1/Java/) | [Test a Java reading log](2021-2022-1/Java/Practice/ReadingLog.java) |
+| [Python Programming](2021-2022-1/python_Programming_python123/) | [Replace text in a string](2021-2022-1/python_Programming_python123/Code/006.%20【基数型1】字符串替换.py) |
+| [Data Structures and Algorithm Design](2021-2022-1/data_Structure_And_Design/) | [Count the moves in a queue](2021-2022-1/data_Structure_And_Design/queue_cost.py) |
+| [Discrete Mathematics](2021-2022-1/discrete_Mathematics/) | [Use the research report template](2021-2022-1/discrete_Mathematics/report-template.md) |
+| [Programming Methods and Practice](2021-2022-1/programming_Degisn_Method_And_Practice/) | [Compare two graph search methods](2021-2022-1/programming_Degisn_Method_And_Practice/search.cpp) |
+| [Web Development Basics](2021-2022-1/Web-Development-Basic/) | [Filter a course catalog](2021-2022-1/Web-Development-Basic/catalog.html) |
+| [Numerical Analysis](2021-2022-1/Numerical-Analysis/) | [Estimate the error in an approximation](2021-2022-1/Numerical-Analysis/error-bounds.ipynb) |
+| [Probability and Mathematical Statistics](2021-2022-1/Probability-and-Statistics/) | [Calculate conditional probabilities and sample means](2021-2022-1/Probability-and-Statistics/sampling.ipynb) |
+
+</details>
+
+<details>
+<summary>Year 2 · Term 2 · 2021–2022 · 5 topics</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [Optimization Methods](2021-2022-2/Optimization-Methods/) | [Compare 1,035 pairs of store locations](2021-2022-2/Optimization-Methods/locations.py) |
+| [Digital Logic](2021-2022-2/Digital-Logic/) | [Check a truth table](2021-2022-2/Digital-Logic/Reports/logic-work.pdf) |
+| [Database Systems](2021-2022-2/Database-Systems/) | [Read the hand-drawn entity–relationship diagram](2021-2022-2/Database-Systems/Reports/database-work.pdf) |
+| [Human–Computer Interaction](2021-2022-2/Human-Computer-Interaction/) | [Review a study of immersive authoring tools](2021-2022-2/Human-Computer-Interaction/Reports/study-review.pdf) |
+| [Computer Graphics](2021-2022-2/Computer-Graphics/) | [Move the joints in a browser](2021-2022-2/Computer-Graphics/joints.html) |
+
+</details>
+
+<details>
+<summary>Year 3 · Term 1 · 2022–2023 · 10 topics</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [Operating Systems](2022-2023-1/Operating-Systems/) | [Trace the bounded queues on Windows](2022-2023-1/Operating-Systems/Listings/queue-original.md) |
+| [Computer Organization and Architecture](2022-2023-1/Computer-Architecture/) | [Trace a load and the addition that uses it](2022-2023-1/Computer-Architecture/pipeline.ipynb) |
+| [Data Collection](2022-2023-1/Data-Collection/) | [Convert a JSON file to CSV](2022-2023-1/Data-Collection/extract.py) |
+| [Data Systems](2022-2023-1/Data-Systems/) | [Compare four NoSQL data models](2022-2023-1/Data-Systems/nosql-notes.pdf) |
+| [Data Warehousing and Data Mining](2022-2023-1/Data-Warehouse-and-Data-Mining/) | [Prepare incomplete records for clustering](2022-2023-1/Data-Warehouse-and-Data-Mining/airline.ipynb) |
+| [Digital Image Processing](2022-2023-1/Digital-Image-Processing/) | [Segment an image](2022-2023-1/Digital-Image-Processing/segmentation.py) |
+| [Deep Learning and Computer Vision](2022-2023-1/Deep-Learning-and-Computer-Vision/) | [Check for images in both training and test sets](2022-2023-1/Deep-Learning-and-Computer-Vision/check_splits.py) |
+| [Machine Learning Labs](2022-2023-1/Machine-Learning-Labs/) | [Find missing ratings](2022-2023-1/Machine-Learning-Labs/check_ratings.py) |
+| [Introduction to Natural Language Understanding](2022-2023-1/Natural-Language-Understanding/) | [Find a review and identify the opinion](2022-2023-1/Natural-Language-Understanding/review-search.ipynb) |
+| [Speech Recognition and Synthesis](2022-2023-1/Speech-Recognition-and-Synthesis/) | [Interpret the YesNo experiment scores](2022-2023-1/Speech-Recognition-and-Synthesis/yesno-record.pdf) |
+
+</details>
+
+<details>
+<summary>Year 3 · Term 2 · 2022–2023 · 5 topics</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [Compiler Principles and Design](2022-2023-2/Compilation-Principle-and-Design/) | [Review the code generation tests](2022-2023-2/Compilation-Principle-and-Design/Reports/code-generation.pdf) |
+| [Computer Networks](2022-2023-2/Computer-Networks/) | [Compare seven Go-Back-N timing records](2022-2023-2/Computer-Networks/timings.csv) |
+| [Network and Information Security](2022-2023-2/NetworksSecurity/) | [Review privacy tests for account pages](2022-2023-2/NetworksSecurity/privacy-review.csv) |
+| [Big Data Processing Technology](2022-2023-2/Big-Data-Processing/) | [Build a distributed inverted index](2022-2023-2/Big-Data-Processing/partitioned-index.ipynb) |
+| [Big Data Project Module](2022-2023-2/Big-Data-Projects/) | [Compare 20 project briefs](2022-2023-2/Big-Data-Projects/project-briefs.csv) |
+
+</details>
+
+<details>
+<summary>Year 4 · Term 1 · 2023–2024 · 1 topic</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [Big Data Applied Algorithms](2023-2024-1/Big-Data-Applied-Algorithms/) | [Test sampling methods and graph reachability](2023-2024-1/Big-Data-Applied-Algorithms/streams-and-graphs.ipynb) |
+
+</details>
+
+<details>
+<summary>Year 4 · Term 2 · 2023–2024 · 2 topics</summary>
+
+| Course or topic | Open a file |
+| --- | --- |
+| [Crime and Punishment in Everyday Life](2023-2024-2/Crime-and-Punishment/) | [Read two excerpts and answer the questions](2023-2024-2/Crime-and-Punishment/reading-seminar.pdf) |
+| [Graduation Project](2023-2024-2/Graduation-Project/) | [Edit a thesis template](2023-2024-2/Graduation-Project/writing-template.docx) |
+
+</details>
+
+<a name="clone-and-check-the-study-files--克隆并检查学习资料"></a>
+
+## Get a local copy
+
+Use Git to clone the repository. Use Python 3.9 or later for the [offline check](verify_archive.py).
+If your system uses `python3` or `py`, replace `python` with that command.
 
 ```sh
 git clone https://github.com/SeeChen/BeiJing-Institute-of-Technology.git
@@ -31,172 +154,60 @@ cd BeiJing-Institute-of-Technology
 python verify_archive.py
 ```
 
-If your system uses `python3` or `py`, use that command in place of `python`. / 如果系统使用 `python3` 或 `py`，请用对应命令替换 `python`。
+The check uses Git and the Python standard library. It checks both home pages, all eight terms, all 43 course folders and the relative paths in the guides.
+It also reports changes to tracked files. It does not run course projects or visit external sites.
 
-The [offline check](verify_archive.py) reads the Git index. It checks the 8 terms, 43 course folders, tracked files and relative paths in the guides.
-It also checks for changes to tracked files. It does not run the projects or open external links.
+### Try the SQLite exercise
 
-[离线检查程序](verify_archive.py)读取 Git 索引，核对 8 个学期、43 个课程或专题、已跟踪文件和指南中的相对路径。它也检查已跟踪文件的改动。程序不运行课程项目，也不访问外部链接。
+Run this command from the repository root. The [test](2021-2022-2/Database-Systems/verify.py) loads the [course enrollment data](2021-2022-2/Database-Systems/enrollment.sql) into memory.
 
-## Start with a file / 直接打开资料
+```sh
+python 2021-2022-2/Database-Systems/verify.py
+```
 
-| Term / 学期 | Example / 示例 | Format / 格式 |
-| --- | --- | --- |
-| 2020-2021-1 | [Midterm calculations in the original handwriting / 期中手写解答](2020-2021-1/微积分%20I/Reports/midterm-work.pdf) | PDF |
-| 2020-2021-2 | [Four spring assignments with worked solutions / 四次春季作业与解答](2020-2021-2/Calculus-II/spring-problems.pdf) | PDF |
-| 2021-2022-1 | [2021 project brief and a packaging exercise / 2021 年课设要求与打包练习](2021-2022-1/Java/Practice/project-checklist.md) | Guide / 指南 |
-| 2021-2022-2 | [From the ER diagram to a working SQLite database / 从手绘 ER 图到 SQLite 数据库](2021-2022-2/Database-Systems/enrollment.sql) | SQL |
-| 2022-2023-1 | [Three prediction tasks / 三种预测任务](2022-2023-1/Machine-Learning-Labs/three-labs.ipynb) | Jupyter |
-| 2022-2023-2 | [Project results and three network labs / 项目实测结果与三个网络实验](2022-2023-2/Computer-Networks/network-records.pdf) | PDF |
-| 2023-2024-1 | [Summaries, sampling and graph distances / 流摘要、抽样与图距离](2023-2024-1/Big-Data-Applied-Algorithms/streams-and-graphs.ipynb) | Jupyter |
-| 2023-2024-2 | [Editable thesis template with a contents field / 可编辑论文模板，含目录域](2023-2024-2/Graduation-Project/writing-template.docx) | DOCX |
+The test tries to book one room for two courses at the same time. Expect a room conflict message and five query results.
+The first result shows average scores of `90.0` for C1 and `78.0` for C2.
 
-Download an HTML exercise to use it offline. For a notebook, open the IPYNB file in Jupyter and run the cells in order.
-Use the course guide for input files and expected results.
+<a name="archive-scope--归档范围"></a>
 
-HTML 练习下载后可离线打开。IPYNB 笔记本请用 Jupyter 打开，按顺序执行各单元。输入文件和预期结果见各课程指南。
+## How to use the files
 
-## Study guides and exercises / 指南与练习
+Open downloaded HTML exercises in a browser. Open notebooks in Jupyter and run the cells in order.
+Check the course guide for inputs, tools and expected results.
 
-<details>
-<summary>More course links / 更多课程入口</summary>
+The [symbol table checks](2022-2023-2/Compilation-Principle-and-Design/Checks/ScopeCheck.java) need only a JDK.
+The full compiler labs also need the course framework.
+The archived [CycleGAN modules](2022-2023-1/Deep-Learning-and-Computer-Vision/CycleGAN/) need a compatible runtime and datasets.
 
-- [C compiler messages / C 编译器提示](2020-2021-2/lexue_C_Language/CommonErrorMessage.md)
-- [Java chapter guide / Java 分章指南](2021-2022-1/Java/)
-- [Bounded queues on Windows / Windows 有界队列](2022-2023-1/Operating-Systems/)
-- [Joint transforms in the browser / 浏览器中的关节变换](2021-2022-2/Computer-Graphics/joints.html)
-- [Check repeated images across two sets / 核对训练集与测试集的重复图像](2022-2023-1/Deep-Learning-and-Computer-Vision/)
-- [Find missing rating rows / 排查漏读的评分记录](2022-2023-1/Machine-Learning-Labs/)
-- [Image segmentation / 图像分割](2022-2023-1/Digital-Image-Processing/)
-- [Compiler labs / 编译原理实验](2022-2023-2/Compilation-Principle-and-Design/)
-- [Go-Back-N / 回退 N 帧协议](2022-2023-2/Computer-Networks/)
-- [Weighted sampling and graphs / 加权抽样与图](2023-2024-1/Big-Data-Applied-Algorithms/)
-- [Thesis checklist / 毕业论文检查表](2023-2024-2/Graduation-Project/)
-
-</details>
-
-## Find a course / 按课程查找
-
-<details>
-<summary>2020-2021-1 · Year 1 · Term 1 / 大一上 · 6 topics / 专题</summary>
-
-- [C Programming · C 语言程序设计](2020-2021-1/C%20语言程序设计/)
-- [Calculus I · 微积分 I](2020-2021-1/微积分%20I/)
-- [Linear Algebra · 线性代数](2020-2021-1/线性代数/)
-- [Engineering Drawing C · 工程制图 C](2020-2021-1/Engineering-Drawing-C/)
-- [Computer Fundamentals · 计算机基础](2020-2021-1/Computer-Fundamentals/)
-- [Overview of China · 中国概况](2020-2021-1/中国概况/)
-
-</details>
-
-<details>
-<summary>2020-2021-2 · Year 1 · Term 2 / 大一下 · 6 topics / 专题</summary>
-
-- [C Programming on Lexue · 乐学 C 语言](2020-2021-2/lexue_C_Language/)
-- [MOOC C Programming · 慕课 C 语言](2020-2021-2/MOOC_C_Language/)
-- [Calculus II · 微积分 II](2020-2021-2/Calculus-II/)
-- [Circuit Analysis · 电路分析](2020-2021-2/Circuit-Analysis/)
-- [University Physics · 大学物理](2020-2021-2/University-Physics/)
-- [Crowds and Networks · 人群与网络](2020-2021-2/人群与网络/)
-
-</details>
-
-<details>
-<summary>2021-2022-1 · Year 2 · Term 1 / 大二上 · 8 topics / 专题</summary>
-
-- [Java Programming · Java 语言程序设计](2021-2022-1/Java/)
-- [Python Programming · Python 程序设计](2021-2022-1/python_Programming_python123/)
-- [Data Structures and Algorithm Design · 数据结构与算法设计](2021-2022-1/data_Structure_And_Design/)
-- [Discrete Mathematics · 离散数学](2021-2022-1/discrete_Mathematics/)
-- [Programming Methods and Practice · 程序设计方法与实践](2021-2022-1/programming_Degisn_Method_And_Practice/)
-- [Web Development Basics · Web 开发基础](2021-2022-1/Web-Development-Basic/)
-- [Numerical Analysis · 数值分析](2021-2022-1/Numerical-Analysis/)
-- [Probability and Mathematical Statistics · 概率论与数理统计](2021-2022-1/Probability-and-Statistics/)
-
-</details>
-
-<details>
-<summary>2021-2022-2 · Year 2 · Term 2 / 大二下 · 5 topics / 专题</summary>
-
-- [Optimization Methods · 最优化方法](2021-2022-2/Optimization-Methods/)
-- [Digital Logic · 数字逻辑](2021-2022-2/Digital-Logic/)
-- [Database Systems · 数据库系统](2021-2022-2/Database-Systems/)
-- [Human–Computer Interaction · 人机交互](2021-2022-2/Human-Computer-Interaction/)
-- [Computer Graphics · 计算机图形学](2021-2022-2/Computer-Graphics/)
-
-</details>
-
-<details>
-<summary>2022-2023-1 · Year 3 · Term 1 / 大三上 · 10 topics / 专题</summary>
-
-- [Operating Systems · 操作系统](2022-2023-1/Operating-Systems/)
-- [Computer Organization and Architecture · 计算机组成与体系结构](2022-2023-1/Computer-Architecture/)
-- [Data Collection · 数据采集](2022-2023-1/Data-Collection/)
-- [Data Systems · 数据系统](2022-2023-1/Data-Systems/)
-- [Data Warehousing and Data Mining · 数据仓库与数据挖掘](2022-2023-1/Data-Warehouse-and-Data-Mining/)
-- [Digital Image Processing · 数字图像处理](2022-2023-1/Digital-Image-Processing/)
-- [Deep Learning and Computer Vision · 深度学习与计算机视觉](2022-2023-1/Deep-Learning-and-Computer-Vision/)
-- [Machine Learning Labs · 机器学习实验](2022-2023-1/Machine-Learning-Labs/)
-- [Introduction to Natural Language Understanding · 自然语言理解初步](2022-2023-1/Natural-Language-Understanding/)
-- [Speech Recognition and Synthesis · 语音识别与合成](2022-2023-1/Speech-Recognition-and-Synthesis/)
-
-</details>
-
-<details>
-<summary>2022-2023-2 · Year 3 · Term 2 / 大三下 · 5 topics / 专题</summary>
-
-- [Compiler Principles and Design · 编译原理与设计](2022-2023-2/Compilation-Principle-and-Design/)
-- [Computer Networks · 计算机网络](2022-2023-2/Computer-Networks/)
-- [Network and Information Security · 网络与信息安全](2022-2023-2/NetworksSecurity/)
-- [Big Data Processing Technology · 大数据处理技术](2022-2023-2/Big-Data-Processing/)
-- [Big Data Project Module · 大数据特色课程模块](2022-2023-2/Big-Data-Projects/)
-
-</details>
-
-<details>
-<summary>2023-2024-1 · Year 4 · Term 1 / 大四上 · 1 topic / 专题</summary>
-
-- [Big Data Applied Algorithms · 大数据应用算法](2023-2024-1/Big-Data-Applied-Algorithms/)
-
-</details>
-
-<details>
-<summary>2023-2024-2 · Year 4 · Term 2 / 大四下 · 2 topics / 专题</summary>
-
-- [Crime and Punishment in Everyday Life · 生活中的犯罪与刑罚](2023-2024-2/Crime-and-Punishment/)
-- [Graduation Project · 毕业设计（论文）](2023-2024-2/Graduation-Project/)
-
-</details>
-
-## Archive scope / 归档范围
-
-| Label / 标记 | What the file contains / 文件内容 |
+| Label in a course guide | What it means |
 | --- | --- |
-| Study copy / 公开副本 | Original work or licensed source. A copy can omit personal details, paths and screenshots. / 原作或带许可的源码。副本可能省略身份信息、路径和截图。 |
-| Excerpt / 整理摘录 | Selected passages, measurements or steps from the archived files. / 从存档中提取的文字、数据或步骤。 |
-| Adaptation / 改编 | An exercise or template that uses the original topic, method or example. / 依据原主题、方法或样例改制的练习与模板。 |
-| New material / 新编 | Supplementary examples and questions. / 新增的例子与练习。 |
-| Index / 索引 | A list of lecture topics or resources. Counts can describe the original collection. / 讲次或资源清单。数量可指原始资料集。 |
+| Study copy | A copy of the original work. It may omit personal details, local paths or screenshots. |
+| Excerpt | Selected text, measurements or steps from the original files. |
+| Adaptation | An exercise or template based on an earlier example or method. |
+| New material | An example or question added for practice. |
+| Index | A list of topics or resources. Counts can refer to the original collection. |
 
-The semester labels describe the archive. They do not certify enrollment.
-Student answers and experimental observations reflect the original work. Check the method and the assumptions before you reuse a result.
+The term labels describe how the files are organized. They do not certify enrollment.
+Check the method and assumptions before you use a student answer or an experimental result.
 
-学期用于归档，不代表正式选课记录。学生作答与实验观察保留原有内容。引用结果前，请核对方法和假设。
-
-A clone contains the study edition. It includes selected originals, anonymous measurements and exercises that use sample data.
-The course guides list the tools for each task. The [symbol table checks](2022-2023-2/Compilation-Principle-and-Design/Checks/ScopeCheck.java) use only a JDK.
-The full compiler labs require the course framework. The historical [CycleGAN modules](2022-2023-1/Deep-Learning-and-Computer-Vision/CycleGAN/) require a compatible runtime and datasets.
-
-克隆可取得完整的学习版，包括选编原作、匿名统计和使用样例数据的练习。所需工具见各课指南。[符号表检查](2022-2023-2/Compilation-Principle-and-Design/Checks/ScopeCheck.java)只需 JDK。完整的编译实验需要课程框架。[早期 CycleGAN 模块](2022-2023-1/Deep-Learning-and-Computer-Vision/CycleGAN/)还需要兼容的运行环境和数据集。
-
-Git excludes `_local/` and `TEMP/`. You do not need these folders for the study edition.
+The public collection works without `_local/` and `TEMP/`. Git excludes those folders.
 A clone cannot restore private drafts, personal records, lecture recordings or the original training data.
 
-Git 忽略 `_local/` 和 `TEMP/`。使用学习版无需这两个目录。克隆无法恢复私人草稿、个人记录、课堂录屏或原始训练数据。
+<a name="use-and-feedback--使用与反馈"></a>
 
-## Use and feedback / 使用与反馈
+## Copyright and license
 
-Read the [repository license](LICENSE) and the notices in each course folder. Check the terms for third-party material before you share it.
-To [report a problem](https://github.com/SeeChen/BeiJing-Institute-of-Technology/issues), give the file path and the expected result.
+The [MIT License](LICENSE) applies only to my original contributions that I have the right to license.
+Include the copyright and permission notices in all copies or substantial portions of that work.
 
-请阅读[仓库许可](LICENSE)和各课程目录中的许可声明。分享第三方资料前，请核对使用条款。[反馈问题](https://github.com/SeeChen/BeiJing-Institute-of-Technology/issues)时请附文件路径和预期结果。
+All third-party material belongs to its respective rights holders, regardless of how it appears in this repository.
+This repository’s MIT License grants no rights to that material.
+If a file combines my work with third-party material, my license covers only my original contribution.
+
+Check the original notices and license terms before you reuse third-party material.
+Obtain permission from the rights holder when required.
+
+## Feedback
+
+To [report an error or a rights concern](https://github.com/SeeChen/BeiJing-Institute-of-Technology/issues), include the file path and describe the issue.
+For a code example, give the expected result. Keep personal data out of public reports.

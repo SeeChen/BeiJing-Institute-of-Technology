@@ -1,6 +1,6 @@
 # Web Development Basics / Web 开发基础
 
-[Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 2 · Term 1 / 大二上](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 ## Study files / 学习资料
 

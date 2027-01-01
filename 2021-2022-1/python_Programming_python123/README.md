@@ -1,6 +1,6 @@
 # Python Programming / Python 程序设计
 
-[Year 2 · Term 1 / 大二上](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 2 · Term 1 / 大二上](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 1. Find the [Python123](https://python123.io/) title in [Code](Code/).
 2. If the title is absent, look for a similar problem.

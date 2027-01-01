@@ -1,6 +1,6 @@
 # 2020-2021-2 · Year 1 · Term 2 / 大一下
 
-[All terms / 全部学期](../README.md) · [Previous term / 上学期](../2020-2021-1/) · [Next term / 下学期](../2021-2022-1/)
+[All terms](../README.md) · [全部学期](../README.zh-CN.md) · [Previous term / 上学期](../2020-2021-1/) · [Next term / 下学期](../2021-2022-1/)
 
 | Course or topic / 课程或专题 | Study material / 学习内容 |
 | --- | --- |

@@ -1,6 +1,6 @@
 # MOOC C Programming / 慕课 C 语言
 
-[Year 1 · Term 2 / 大一下](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 1 · Term 2 / 大一下](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 This folder contains exercises from the 14th session of the [BIT course](https://www.icourse163.org/course/BIT-20019).
 

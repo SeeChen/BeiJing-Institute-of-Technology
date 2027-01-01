@@ -1,6 +1,6 @@
 # Crowds and Networks / 人群与网络
 
-[Year 1 · Term 2 / 大一下](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 1 · Term 2 / 大一下](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 The [book folder](书籍/) contains *Networks, Crowds, and Markets*.
 

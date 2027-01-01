@@ -34,7 +34,11 @@ def check():
             raise ValueError("Private path in the index / Git 索引中含私有路径")
         if not (ROOT / f).is_file():
             raise ValueError(f"Missing tracked file / 缺少已跟踪文件: {f}")
-    for folder in terms | courses | {""}:
+    home_pages = {"README.md", "README.zh-CN.md"}
+    for page in home_pages:
+        if page not in files:
+            raise ValueError(f"Missing home page / 缺少首页: {page}")
+    for folder in terms | courses:
         if posixpath.join(folder, "README.md") not in files:
             raise ValueError(f"Missing README / 缺少指南: {folder}")
     for course in courses:
@@ -56,8 +60,19 @@ def check():
                 raise ValueError(f"Broken path / 路径无效: {f} -> {dest}")
             targets[f].add(dest)
             links += 1
-    if not (terms | courses) <= targets["README.md"]:
-        raise ValueError("Incomplete home page index / 首页索引不全")
+    for page in home_pages:
+        required = terms | courses | (home_pages - {page}) | {"LICENSE"}
+        missing = required - targets[page]
+        if missing:
+            raise ValueError(f"Missing link / 首页缺少链接: {page} -> {min(missing)}")
+    # Compare the destinations, not the translated labels. / 比较链接目标，忽略译文差异。
+    mismatch = (targets["README.md"] ^ targets["README.zh-CN.md"]) - home_pages
+    if mismatch:
+        raise ValueError(f"Link on only one home page / 两版首页链接不一致: {min(mismatch)}")
+    for folder in terms | courses:
+        guide = folder + "/README.md"
+        if not home_pages <= targets[guide]:
+            raise ValueError(f"Missing home page link / 缺少返回首页的链接: {guide}")
     for course in courses:
         term = course.split("/")[0]
         if course not in targets[term + "/README.md"]:

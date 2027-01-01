@@ -1,6 +1,6 @@
 # University Physics / 大学物理
 
-[Year 1 · Term 2 / 大一下](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 1 · Term 2 / 大一下](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 ## Study files / 学习资料
 

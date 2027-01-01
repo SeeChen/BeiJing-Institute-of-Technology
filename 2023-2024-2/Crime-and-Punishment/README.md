@@ -1,6 +1,6 @@
 # Crime and Punishment in Everyday Life / 生活中的犯罪与刑罚
 
-[Year 4 · Term 2 / 大四下](../README.md) · [All terms / 全部学期](../../README.md)
+[Year 4 · Term 2 / 大四下](../README.md) · [All terms](../../README.md) · [全部学期](../../README.zh-CN.md)
 
 ## Study files / 学习资料
 

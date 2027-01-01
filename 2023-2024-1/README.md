@@ -1,6 +1,6 @@
 # 2023-2024-1 · Year 4 · Term 1 / 大四上
 
-[All terms / 全部学期](../README.md) · [Previous term / 上学期](../2022-2023-2/) · [Next term / 下学期](../2023-2024-2/)
+[All terms](../README.md) · [全部学期](../README.zh-CN.md) · [Previous term / 上学期](../2022-2023-2/) · [Next term / 下学期](../2023-2024-2/)
 
 | Course or topic / 课程或专题 | Study material / 学习内容 |
 | --- | --- |
